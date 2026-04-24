@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
+  <g id="그룹_57" data-name="그룹 57" transform="translate(-201 -1407)">
+    <path id="패스_225" data-name="패스 225" d="M9,0A9,9,0,1,1,0,9,9,9,0,0,1,9,0Z" transform="translate(201 1407)" fill="#676a7d"/>
+    <g id="Back" transform="translate(215.425 1421.791) rotate(180)">
+      <path id="패스_214" data-name="패스 214" d="M10.668,4.647H2.817L6.184,1.279a.642.642,0,0,0,0-.909L6,.188a.643.643,0,0,0-.909,0l-5,5a.321.321,0,0,0,0,.455l5,5a.643.643,0,0,0,.909,0l.182-.182a.643.643,0,0,0,0-.909L2.817,6.19h7.851a.643.643,0,0,0,.643-.643V5.289A.643.643,0,0,0,10.668,4.647Z" transform="translate(0)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

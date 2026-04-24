@@ -1,0 +1,542 @@
+/* ================================================================================================
+   INTOZOI 애플리케이션 기본 스타일 시트
+   ================================================================================================ */
+
+/* 전체 위젯에 Pretendard 폰트 적용 */
+QWidget {
+    background-color: transparent;
+    border: none;
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 500;
+    color: #676A7D; /* 기본 텍스트 색상 */
+}
+
+/* 메인 애플리케이션 배경 및 배경 이미지 */
+#intoZOI {
+    background-color: #ffffff;
+    background-image: url('UI/Source/BG.svg'); /* UI/Source/ 기준 상대 경로 */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-origin: padding-box;
+    opacity: 1;
+}
+
+/* LogoArea(QWidget) 배경 및 투명도 */
+#LogoArea {
+    background-color: transparent;
+    background-image: url('UI/Source/TitleBG.svg'); /* UI/Source/ 기준 상대 경로 */
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-origin: padding-box;
+    background-size: contain;
+    opacity: 0.4;
+}
+
+/* inZOILogo QLabel 배경 및 투명도 */
+QLabel#inZOILogo {
+    background-color: transparent;
+    background-image: url('UI/Source/inZOI_BI_White.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-origin: padding-box;
+    background-size: contain;
+    opacity: 1;
+    color: transparent;
+}
+
+/* DCCToolLogo QLabel 배경 및 투명도 */
+QLabel#DCCToolLogo {
+    image: url('UI/Source/Maya_Icon.svg');
+    padding: 15px 0px 15px 0px;
+    background: transparent;
+}
+
+/* PlugInLogo QLabel 텍스트 스타일링 */
+QLabel#PlugInLogo {
+    background-color: transparent;
+    opacity: 1;
+    color: #000000;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 24px;
+    font-weight: 600; /* SemiBold */
+    line-height: 36px;
+    text-align: center;
+}
+
+QLabel#TutorialsLabel {
+    font-size: 18px;
+    color: #212144;
+}
+
+QLabel#TutorialsIconLabel {
+    background-color: transparent;
+    background-image: url('UI/Source/goToTutorialIcon.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-origin: padding-box;
+    background-size: contain;
+    opacity: 1;
+    color: transparent;
+}
+
+QLabel#VersionLabel {
+    font-size: 18px;
+}
+
+QLabel#CHASetupLabel,
+QLabel#SkinningTestLabel,
+QLabel#ShortcutsLabel {
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 700;           /* Bold 스타일 */
+    font-size: 20px;             /* 폰트 크기 20px */
+    color: #3D3E5B;              /* 텍스트 색상 #3D3E5B */
+    qproperty-alignment: 'AlignLeft'; /* 텍스트 왼쪽 정렬 */
+    line-height: 36px;           /* 행간 36px (Qt에서 무시될 수 있음) */
+    /* 필요하다면 padding 등을 이용해 시각적 여백 조정 */
+}
+
+
+/* ================================================================================================
+   QPushButton 스타일링
+   ================================================================================================ */
+
+/* 공통 QPushButton 스타일 */
+QPushButton {
+    /* 폰트 설정 */
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 500; /* Regular */
+    font-size: 18px;
+    color: #676A7D; /* 기본 텍스트 색상 */
+
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    background-color: #ffffff;
+    padding: 0;
+}
+
+QWidget#ApplyTestAnimGrp QPushButton:hover,
+QWidget#ViewModeGrp QPushButton:hover {
+    background-color: #D6EEFF;
+}
+
+QWidget#ApplyTestAnimGrp QPushButton:pressed,
+QWidget#ViewModeGrp QPushButton:pressed {
+    background-color: #A9D6FF;
+}
+
+/* DressBtn 스타일 */
+QPushButton#DressBtn {
+    background-image: url('UI/Source/Dress_Default_Icon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QPushButton#DressBtn:hover {
+    background-image: url('UI/Source/Dress_Hover_Icon.png');
+}
+
+QPushButton#DressBtn:pressed {
+    background-image: url('UI/Source/Dress_Pressed_Icon.png');
+}
+
+QPushButton#DressBtn:checked {
+    background-image: url('UI/Source/Dress_Pressed_Icon.png');
+}
+
+QPushButton#DressBtn:disabled {
+    background-image: url('UI/Source/Dress_Disabled_Icon.png');
+}
+
+/* FaceBtn 스타일 */
+QPushButton#FaceBtn {
+    background-image: url('UI/Source/Face_Default_Icon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QPushButton#FaceBtn:hover {
+    background-image: url('UI/Source/Face_Hover_Icon.png');
+}
+
+QPushButton#FaceBtn:pressed {
+    background-image: url('UI/Source/Face_Pressed_Icon.png');
+}
+
+QPushButton#FaceBtn:checked {
+    background-image: url('UI/Source/Face_Pressed_Icon.png');
+}
+
+QPushButton#FaceBtn:disabled {
+    background-image: url('UI/Source/Face_Disabled_Icon.png');
+}
+
+
+/* BodyBtn 스타일 */
+QPushButton#BodyBtn {
+    background-image: url('UI/Source/Body_Default_Icon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QPushButton#BodyBtn:hover {
+    background-image: url('UI/Source/Body_Hover_Icon.png');
+}
+
+QPushButton#BodyBtn:pressed {
+    background-image: url('UI/Source/Body_Pressed_Icon.png');
+}
+
+QPushButton#BodyBtn:checked {
+    background-image: url('UI/Source/Body_Pressed_Icon.png');
+}
+
+QPushButton#BodyBtn:disabled {
+    background-image: url('UI/Source/Body_Disabled_Icon.png');
+}
+
+/* HairBtn 스타일 */
+QPushButton#HairBtn {
+    background-image: url('UI/Source/Hair_Default_Icon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QPushButton#HairBtn:hover {
+    background-image: url('UI/Source/Hair_Hover_Icon.png');
+}
+
+QPushButton#HairBtn:pressed {
+    background-image: url('UI/Source/Hair_Pressed_Icon.png');
+}
+
+QPushButton#HairBtn:checked {
+    background-image: url('UI/Source/Hair_Pressed_Icon.png');
+}
+
+QPushButton#HairBtn:disabled {
+    background-image: url('UI/Source/Hair_Disabled_Icon.png');
+}
+
+/* MotionBtn 스타일 */
+QPushButton#MotionBtn {
+    background-image: url('UI/Source/Motion_Default_Icon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QPushButton#MotionBtn:hover {
+    background-image: url('UI/Source/Motion_Hover_Icon.png');
+}
+
+QPushButton#MotionBtn:pressed {
+    background-image: url('UI/Source/Motion_Pressed_Icon.png');
+}
+
+QPushButton#MotionBtn:checked {
+    background-image: url('UI/Source/Motion_Pressed_Icon.png');
+}
+
+QPushButton#MotionBtn:disabled {
+    background-image: url('UI/Source/Motion_Disabled_Icon.png');
+}
+
+/* FurnitureBtn 스타일 */
+QPushButton#FurnitureBtn {
+    background-image: url('UI/Source/Furniture_Default_Icon.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+QPushButton#FurnitureBtn:hover {
+    background-image: url('UI/Source/Furniture_Hover_Icon.png');
+}
+
+QPushButton#FurnitureBtn:pressed {
+    background-image: url('UI/Source/Furniture_Pressed_Icon.png');
+}
+
+QPushButton#FurnitureBtn:checked {
+    background-image: url('UI/Source/Furniture_Pressed_Icon.png');
+}
+
+QPushButton#FurnitureBtn:disabled {
+    background-image: url('UI/Source/Furniture_Disabled_Icon.png');
+}
+
+QPushButton#MaleBtn,
+QPushButton#FemaleBtn,
+QPushButton#ChildBtn,
+QPushButton#ImportOutfitBtn,
+QPushButton#ImportSampleOutfitBtn,
+QPushButton#SelectionCopySkinWeightBtn,
+QPushButton#CopySkinWeightBtn {
+    /* 배경 및 테두리 */
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+
+    /* 폰트 설정 */
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 500; /* Regular */
+    font-size: 18px;
+    color: #676A7D;
+
+    /* 크기 및 정렬 */
+    min-height: 36px;
+    padding: 10px 10px; /* 좌우 패딩 */
+    qproperty-alignment: 'AlignCenter'; /* 텍스트 가운데 정렬 */
+}
+
+/* Hover 상태 */
+QPushButton#MaleBtn:hover,
+QPushButton#FemaleBtn:hover,
+QPushButton#ChildBtn:hover,
+QPushButton#ImportOutfitBtn:hover,
+QPushButton#ImportSampleOutfitBtn:hover,
+QPushButton#SelectionCopySkinWeightBtn:hover,
+QPushButton#CopySkinWeightBtn:hover {
+    background-color: #D6EEFF;
+    border: none;
+}
+
+/* Pressed 상태 */
+QPushButton#MaleBtn:pressed,
+QPushButton#FemaleBtn:pressed,
+QPushButton#ChildBtn:pressed,
+QPushButton#ImportOutfitBtn:pressed,
+QPushButton#ImportSampleOutfitBtn:pressed,
+QPushButton#SelectionCopySkinWeightBtn:pressed,
+QPushButton#CopySkinWeightBtn:pressed {
+    background-color: #D6EEFF;
+    border: none;
+}
+
+QPushButton#MaleBtn:disabled,
+QPushButton#FemaleBtn:disabled,
+QPushButton#ChildBtn:disabled,
+QPushButton#ImportOutfitBtn:disabled,
+QPushButton#ImportSampleOutfitBtn:disabled,
+QPushButton#SelectionCopySkinWeightBtn:disabled,
+QPushButton#CopySkinWeightBtn:disabled {
+    background-color: rgba(255, 255, 255, 0.4);
+    color: rgba(103, 106, 125, 0.4);
+    opacity: 0.3;
+}
+
+QPushButton#ExportAssetBtn {
+    /* 배경 및 테두리 */
+    background-color: #82C1FA;
+    border: none;
+    border-radius: 10px;
+
+    /* 폰트 설정 */
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 500; /* Medium */
+    font-size: 18px;
+    color: #FFFFFF;
+
+    min-height: 36px;
+    padding: 10px 10px;
+    qproperty-alignment: 'AlignCenter';
+}
+
+QPushButton#ExportAssetBtn:hover {
+    background-color: #1B7FF5;
+    border: none;
+}
+
+QPushButton#ExportAssetBtn:pressed {
+    background-color: #1B7FF5;
+    border: none;
+}
+
+QPushButton#ExportAssetBtn:disabled {
+    background-color: rgba(161, 212, 253, 0.4);
+    color: rgba(255, 255, 255, 0.4);
+    opacity: 0.3;
+}
+
+/* ================================================================================================
+   CategoryLine 스타일링
+   ================================================================================================ */
+
+/* CategoryLine QFrame 스타일링 */
+QFrame#CategoryLine {
+    border: 3px solid rgba(132, 134, 148, 0.15);
+    height: 3px;
+}
+
+QFrame#ImportGrpLine,
+QFrame#SetupLine,
+QFrame#SkinningTestLine,
+QFrame#ExportLine {
+    border: 2px solid #DEE3EB;
+    height: 2px; /* 라인의 높이를 명시적으로 지정 */
+}
+
+/* ================================================================================================
+   추가된 QWidget 스타일링
+   ================================================================================================ */
+
+/* VersionArea QWidget 스타일링 */
+QWidget#VersionArea {
+    background-image: url('UI/Source/VersionArea_BG.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.4;
+}
+
+/* SetsArea QWidget 스타일링 */
+QWidget#SetsArea {
+    background-image: url('UI/Source/SubBG.svg');
+    background-color: #F3F8FD;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 1;
+    border-top: 1px solid #E0E1E4;
+}
+
+/* ================================================================================================
+   QGroupBox 스타일링 for ImportCHAGrp, ApplyTestAnimGrp, ExportGrp, ViewModeGrp
+   ================================================================================================ */
+
+/* 기본 QGroupBox 스타일 */
+QGroupBox#ImportCHAGrp,
+QGroupBox#ApplyTestAnimGrp,
+QGroupBox#ExportGrp,
+QGroupBox#ViewModeGrp {
+    background: transparent; /* 배경 투명 처리 */
+    border: none;            /* 테두리 제거 */
+    font-family: 'Pretendard', sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    color: #3D3E5B;
+}
+
+/* ================================================================================================
+   QPushButton 스타일링 for SetsBtn, OutwearBtn, TopsBtn, BottomsBtn, ShoesBtn
+   ================================================================================================ */
+
+QPushButton#SetsBtn,
+QPushButton#OutwearBtn,
+QPushButton#TopsBtn,
+QPushButton#BottomsBtn,
+QPushButton#ShoesBtn {
+    /* 폰트 설정 */
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 600; /* SemiBold */
+    font-size: 18px;
+    line-height: 36px;
+
+    /* 텍스트 정렬 및 색상 */
+    text-align: left;
+    color: rgba(132, 134, 148, 1);
+
+    /* 배경 및 테두리 설정 */
+    background-color: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+
+    /* 패딩 설정 */
+    padding: 5px 10px;
+}
+
+/* Hover 상태 */
+QPushButton#SetsBtn:hover,
+QPushButton#OutwearBtn:hover,
+QPushButton#TopsBtn:hover,
+QPushButton#BottomsBtn:hover,
+QPushButton#ShoesBtn:hover {
+    color: #62ADF7;
+}
+
+/* Pressed 상태 */
+QPushButton#SetsBtn:pressed,
+QPushButton#OutwearBtn:pressed,
+QPushButton#TopsBtn:pressed,
+QPushButton#BottomsBtn:pressed,
+QPushButton#ShoesBtn:pressed {
+    color: #1B7FF5;
+    border-bottom-color: #1B7FF5;
+    border-radius: 0; /* 눌렀을 때도 둥근 모서리 없음 */
+}
+
+/* Checked 상태 */
+QPushButton#SetsBtn:checked,
+QPushButton#OutwearBtn:checked,
+QPushButton#TopsBtn:checked,
+QPushButton#BottomsBtn:checked,
+QPushButton#ShoesBtn:checked {
+    color: #1B7FF5;
+    border-bottom-color: #1B7FF5;
+    border-radius: 0; /* 눌렀을 때도 둥근 모서리 없음 */
+}
+
+/* Disabled 상태 */
+QPushButton#SetsBtn:disabled,
+QPushButton#OutwearBtn:disabled,
+QPushButton#TopsBtn:disabled,
+QPushButton#BottomsBtn:disabled,
+QPushButton#ShoesBtn:disabled {
+    color: rgba(132, 134, 148, 0.3);
+}
+
+QPushButton#SBSBtn {
+    background-color: #ccc; /* 비활성(OFF) 상태 배경색 */
+    border: none;
+    border-radius: 10px;
+    min-width: 120px;
+    min-height: 30px;
+    color: #ffffff;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 16px;
+    font-weight: 500; /* Medium */
+    padding: 0;
+    text-align: center;
+}
+
+QPushButton#SBSBtn:checked {
+    /* 활성(ON) 상태 시 배경색 변경 */
+    background-color: #A1D4FD;
+}
+
+QPushButton#SBSBtn:hover {
+    /* 활성(ON) 상태 시 배경색 변경 */
+    background-color: #1B7FF5;
+}
+
+QRadioButton {
+    font-family: 'Pretendard', sans-serif;
+    font-weight: 500; /* Regular */
+    font-size: 18px;
+    color: #676A7D;
+    /* line-height는 Qt QSS에서 지원되지 않으므로 필요 시 패딩 또는 레이아웃 조정 필요 */
+}
+
+QRadioButton::indicator {
+    width: 19px;
+    height: 19px;
+    border: 2px solid #CBD3DF;
+    border-radius: 9.5px; /* 19px/2 = 9.5px */
+    background: #FFFFFF;
+}
+
+QRadioButton::indicator:checked {
+    border: 2px solid #CBD3DF;
+    border-radius: 9.5px;
+    background: qradialgradient(
+        spread:pad,
+        cx:0.5, cy:0.5,    /* 그라디언트 중심 */
+        fx:0.5, fy:0.5,    /* 포커스 점도 중심에 맞춤 */
+        radius:0.5,        /* 전체 반지름(9.5px) */
+        stop:0 #62ADF7,    /* 중심부터 파란색 시작 */
+        stop:0.58 #62ADF7, /* 약 58%까지 파란색 유지 -> 약 11px 직경 원 */
+        stop:0.581 #FFFFFF,
+        stop:1 #FFFFFF
+    );
+}
+
+
