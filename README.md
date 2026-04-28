@@ -32,18 +32,15 @@ Supports inZOI character customization workflows in Blender and Autodesk Maya.
 
 > **Supported OS: Windows only**
 > Path definitions and font installation routines are Windows-specific.
+> Administrator privileges may be required on first launch for Pretendard font installation into `C:\Windows\Fonts`. A UAC prompt will appear automatically if needed.
 
 ### Blender
-
-> Administrator privileges may be required on first launch for Pretendard font installation into `C:\Windows\Fonts`. A UAC prompt will appear automatically if needed.
 
 1. Install `BlenderPlugin.zip` via **Edit > Preferences > Add-ons > Install** in Blender.
 2. Enable **inZOI ModKit** in the add-on list.
 3. PySide6 will be installed automatically on first launch.
 
 ### Maya
-
-> Administrator privileges may be required on first launch for Pretendard font installation into `C:\Windows\Fonts`. A UAC prompt will appear automatically if needed.
 
 1. Drag and drop `Maya_intoZOI_Install.py` into the Maya viewport.
 2. Restart Maya — an **inZOI ModKit** button will appear on the shelf.
