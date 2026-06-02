@@ -20,9 +20,9 @@ Supports inZOI character customization workflows in Blender and Autodesk Maya.
 
 | Version | Date | File | SHA-256 |
 |---------|------|------|---------|
-| v1.0.0 | 2026-04-28 | `BlenderPlugin.zip` | `c809da64...` ※ |
+| v1.0.0 | 2026-04-28 | `BlenderPlugin.zip` | `079137d8484f1cc47e3954ea7c50ab7d34f6b7cf1f1bd2e097e9ae1a57b70876` |
 
-> ※ Full checksum available in `SHA256SUMS.txt` on the releases page.
+> The SHA-256 above is updated automatically at publish time. The same checksum is also written to `plugins/SHA256SUMS.txt`.
 
 ### Maya Plugin
 
