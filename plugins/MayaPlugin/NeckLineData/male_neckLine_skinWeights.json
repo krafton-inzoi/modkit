@@ -1,0 +1,2472 @@
+{
+    "LOD0_set": {
+        "SKM_male_FaceMesh_LOD0.vtx[6]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6472534318643617,
+                "clavicle_scap_l": 0.16874937193763748,
+                "upperarm_bck_l": 0.006993548039225359,
+                "clavicle_r": 0.0010761963604748364,
+                "clavicle_scap_r": 0.16891027752662138,
+                "upperarm_out_r": 1.576304194254636e-10,
+                "upperarm_bck_r": 0.007017174114048872
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[7]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6439952202523874,
+                "clavicle_scap_l": 0.13860475614654041,
+                "upperarm_bck_l": 0.003999467698724103,
+                "clavicle_r": 0.0031861227342592897,
+                "clavicle_scap_r": 0.19806906665128096,
+                "upperarm_out_r": 0.0010934370053586125,
+                "upperarm_bck_r": 0.011051929511449348
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[10]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.634552332286326,
+                "clavicle_scap_l": 0.1085876450346361,
+                "upperarm_bck_l": 0.001963062681996908,
+                "clavicle_r": 0.008247451155913577,
+                "clavicle_out_r": 5.314927974510729e-09,
+                "clavicle_scap_r": 0.22654721554749188,
+                "upperarm_out_r": 0.0040134717023844226,
+                "upperarm_bck_r": 0.0160888162763231
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[13]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6173527901943068,
+                "clavicle_scap_l": 0.08141396404347556,
+                "clavicle_r": 0.016606048684240537,
+                "clavicle_out_r": 0.0022864136845892344,
+                "clavicle_scap_r": 0.2511135223708151,
+                "upperarm_out_r": 0.00782096705261213,
+                "upperarm_bck_r": 0.023406293969960485
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[16]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5909564020287695,
+                "clavicle_scap_l": 0.05663788804482864,
+                "clavicle_r": 0.0315736572964809,
+                "clavicle_out_r": 0.005720463331801975,
+                "clavicle_scap_r": 0.26966589324492124,
+                "upperarm_out_r": 0.01345777286511903,
+                "upperarm_bck_r": 0.03198791380821114,
+                "neck_01": 9.379867553710938e-09
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5529909996080781,
+                "clavicle_scap_l": 0.03610176839107346,
+                "clavicle_r": 0.05632426031124469,
+                "clavicle_out_r": 0.010755601416391283,
+                "clavicle_scap_r": 0.27912204390210416,
+                "upperarm_out_r": 0.0217578754960744,
+                "upperarm_bck_r": 0.04179877592557612,
+                "neck_01": 0.001148674949457804
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[26]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5038041204807603,
+                "clavicle_scap_l": 0.02076638575617454,
+                "clavicle_r": 0.09154982930150643,
+                "clavicle_out_r": 0.017373757093747843,
+                "clavicle_scap_r": 0.2784869751593678,
+                "upperarm_out_r": 0.03410545819673518,
+                "upperarm_bck_r": 0.052533566888118,
+                "neck_01": 0.0013799071235899563
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[29]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.44528813864282374,
+                "clavicle_scap_l": 0.010742320238537191,
+                "clavicle_r": 0.13510533405947794,
+                "clavicle_out_r": 0.025126990095022242,
+                "clavicle_scap_r": 0.26703701511398775,
+                "upperarm_out_r": 0.05160135605517118,
+                "upperarm_bck_r": 0.06356417269998574,
+                "neck_01": 0.0015346730949942213
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[32]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.3825650799354421,
+                "clavicle_scap_l": 0.004883430444043816,
+                "clavicle_r": 0.18237860890075597,
+                "clavicle_out_r": 0.03363038131613751,
+                "clavicle_scap_r": 0.2453359786388636,
+                "upperarm_out_r": 0.07548580368810302,
+                "upperarm_bck_r": 0.07408590796906124,
+                "neck_01": 0.0016348091075927599
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[38]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.3220112652035274,
+                "clavicle_scap_l": 0.0015280437053951843,
+                "clavicle_r": 0.2272988769302551,
+                "clavicle_out_r": 0.042267385331912884,
+                "clavicle_scap_r": 0.21529819442857684,
+                "upperarm_correctiveRoot_r": 1.49573531926378e-13,
+                "upperarm_out_r": 0.10700425528495539,
+                "upperarm_fwd_r": 7.184825144776899e-08,
+                "upperarm_bck_r": 0.0829202650530488,
+                "neck_01": 0.0016716422139275544
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[41]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.265562969122588,
+                "clavicle_r": 0.26547721163295324,
+                "clavicle_out_r": 0.05013163260381126,
+                "clavicle_scap_r": 0.17904566958774953,
+                "upperarm_correctiveRoot_r": 1.3623445746440114e-08,
+                "upperarm_out_r": 0.14821762333557187,
+                "upperarm_fwd_r": 0.0015696615576340277,
+                "upperarm_bck_r": 0.08837506080116944,
+                "neck_01": 0.0016201577350769885
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[44]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.21420213072526872,
+                "clavicle_r": 0.2943972237415509,
+                "clavicle_out_r": 0.05623268552658513,
+                "clavicle_scap_r": 0.13980926587170608,
+                "upperarm_correctiveRoot_r": 2.1253050139569905e-08,
+                "upperarm_out_r": 0.2017212167697084,
+                "upperarm_fwd_r": 0.0037313249670748584,
+                "upperarm_bck_r": 0.08844772122369086,
+                "neck_01": 0.0014584099213648448
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[50]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.1683238778822245,
+                "clavicle_r": 0.31425014587276007,
+                "clavicle_out_r": 0.05973927564219899,
+                "clavicle_scap_r": 0.10118373829942183,
+                "upperarm_correctiveRoot_r": 1.2169007379385775e-07,
+                "upperarm_out_r": 0.26701545184568043,
+                "upperarm_fwd_r": 0.007236663697025587,
+                "upperarm_bck_r": 0.08110151901697801,
+                "neck_01": 0.0011492060536369508
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[53]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.13202050799523005,
+                "clavicle_r": 0.326157538698908,
+                "clavicle_out_r": 0.06074831130412792,
+                "clavicle_scap_r": 0.06932229620379485,
+                "upperarm_correctiveRoot_r": 1.7822223091217805e-07,
+                "upperarm_out_r": 0.33163307663153085,
+                "upperarm_fwd_r": 0.012495639218444156,
+                "upperarm_bck_r": 0.06762245172573311
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[56]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.1048020023607772,
+                "clavicle_r": 0.33154656340297606,
+                "clavicle_out_r": 0.05946878469924111,
+                "clavicle_scap_r": 0.04517250120905201,
+                "upperarm_correctiveRoot_r": 8.867895328545976e-08,
+                "upperarm_out_r": 0.3865972731903305,
+                "upperarm_fwd_r": 0.020006976050583655,
+                "upperarm_bck_r": 0.05240581040808608
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[60]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.08602232530703277,
+                "clavicle_r": 0.3346401297088423,
+                "clavicle_out_r": 0.05678810975574273,
+                "clavicle_scap_r": 0.028180499203796706,
+                "upperarm_correctiveRoot_r": 1.1660030846593295e-07,
+                "upperarm_out_r": 0.42508171719575566,
+                "upperarm_fwd_r": 0.030591523749882638,
+                "upperarm_bck_r": 0.03869557847863875
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[63]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.0743885146872066,
+                "clavicle_r": 0.3411392688968656,
+                "clavicle_out_r": 0.053519478558518255,
+                "clavicle_scap_r": 0.01677558016604029,
+                "upperarm_correctiveRoot_r": 4.148344210238944e-08,
+                "upperarm_out_r": 0.44123712750468475,
+                "upperarm_fwd_r": 0.0451195746483929,
+                "upperarm_bck_r": 0.02782041405484952
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[66]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.06760568902259892,
+                "clavicle_r": 0.35468100090140153,
+                "clavicle_out_r": 0.049577750327978246,
+                "clavicle_scap_r": 0.008430237439883153,
+                "upperarm_correctiveRoot_r": 6.433470750597944e-08,
+                "upperarm_out_r": 0.43650429985672096,
+                "upperarm_fwd_r": 0.06376471121029315,
+                "upperarm_in_r": 2.779912132523174e-07,
+                "upperarm_bck_r": 0.019435968915203175
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[69]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.0642456219624309,
+                "clavicle_r": 0.37526811957010464,
+                "clavicle_out_r": 0.04481375546154335,
+                "clavicle_scap_r": 5.330566322202829e-07,
+                "upperarm_correctiveRoot_r": 2.8916741306117625e-08,
+                "upperarm_out_r": 0.4129831249588539,
+                "upperarm_fwd_r": 0.08615405000888147,
+                "upperarm_in_r": 0.0035770599905288656,
+                "upperarm_bck_r": 0.012957706074283553
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[72]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.06355257453622772,
+                "clavicle_r": 0.3997743369368338,
+                "clavicle_out_r": 0.03905927239714666,
+                "clavicle_scap_r": 3.225108665976924e-08,
+                "upperarm_correctiveRoot_r": 2.0134967956156563e-07,
+                "upperarm_out_r": 0.37172342351295595,
+                "upperarm_fwd_r": 0.11123680299186392,
+                "upperarm_in_r": 0.0065487470318367135,
+                "upperarm_bck_r": 0.008104608992368912
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[75]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.06537716267498561,
+                "clavicle_r": 0.4274534013422963,
+                "clavicle_out_r": 0.032596622263734644,
+                "upperarm_correctiveRoot_r": 4.402631224922031e-07,
+                "upperarm_out_r": 0.3215992140024213,
+                "upperarm_fwd_r": 0.13828048206318022,
+                "upperarm_in_r": 0.010261388956300384,
+                "upperarm_bck_r": 0.00443128843395909
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[78]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.06883678126709099,
+                "clavicle_pec_r": 1.8607404025287162e-07,
+                "clavicle_r": 0.4556692775501788,
+                "clavicle_out_r": 0.025419544200033395,
+                "upperarm_correctiveRoot_r": 4.1367139461089594e-07,
+                "upperarm_out_r": 0.2697093133215542,
+                "upperarm_fwd_r": 0.1655079099225507,
+                "upperarm_in_r": 0.014856395459910698,
+                "upperarm_bck_r": 1.7853324631925664e-07
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[82]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.07446543101903379,
+                "clavicle_pec_r": 6.13243919204085e-07,
+                "clavicle_r": 0.47970554225750434,
+                "clavicle_out_r": 0.018218827913476517,
+                "upperarm_correctiveRoot_r": 5.672573092697294e-07,
+                "upperarm_out_r": 0.21762996613361543,
+                "upperarm_fwd_r": 0.1898435897699743,
+                "upperarm_in_r": 0.020135462405167243
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[112]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.08184379577309309,
+                "clavicle_pec_r": 0.00577955419054405,
+                "clavicle_r": 0.49688262476067835,
+                "clavicle_out_r": 0.011685443901581908,
+                "upperarm_correctiveRoot_r": 6.135119185331112e-07,
+                "upperarm_out_r": 0.16907228347215492,
+                "upperarm_fwd_r": 0.20921774790568987,
+                "upperarm_in_r": 0.02551793648433932
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[116]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.09258268935928492,
+                "clavicle_pec_r": 0.010656545528406473,
+                "spine_04_latissimus_r": 3.327015445006835e-07,
+                "clavicle_r": 0.5096631189046941,
+                "clavicle_out_r": 0.004472518204983203,
+                "upperarm_correctiveRoot_r": 5.870040007583795e-07,
+                "upperarm_out_r": 0.1278776287377647,
+                "upperarm_fwd_r": 0.22403221636288084,
+                "upperarm_in_r": 0.03071436319644034
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[119]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.10728349050753473,
+                "clavicle_pec_r": 0.016767172485640327,
+                "spine_04_latissimus_r": 4.792997516270363e-07,
+                "clavicle_r": 0.5131632407683001,
+                "clavicle_out_r": 0.001373198342115313,
+                "upperarm_correctiveRoot_r": 5.963846609474383e-07,
+                "upperarm_out_r": 0.09436059366367153,
+                "upperarm_fwd_r": 0.2320605555038736,
+                "upperarm_in_r": 0.03499067304445157
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[123]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.12722822621826968,
+                "clavicle_pec_r": 0.025049782228029647,
+                "spine_04_latissimus_r": 5.98650904744514e-07,
+                "clavicle_r": 0.5071626100457505,
+                "clavicle_out_r": 2.7745491582962127e-08,
+                "upperarm_correctiveRoot_r": 5.296015672494367e-07,
+                "upperarm_out_r": 0.06857537047417697,
+                "upperarm_fwd_r": 0.23376937967823933,
+                "upperarm_in_r": 0.03821347535757028
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[124]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.15336832506381937,
+                "clavicle_pec_r": 0.03821259493978509,
+                "spine_04_latissimus_r": 0.0025285315369946468,
+                "clavicle_r": 0.48502735902229166,
+                "upperarm_correctiveRoot_r": 3.6151288694143297e-07,
+                "upperarm_out_r": 0.051858683577563354,
+                "upperarm_fwd_r": 0.2278354621478989,
+                "upperarm_in_r": 0.04116868219876011
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[127]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.1829113912235077,
+                "clavicle_pec_r": 0.05320112707007911,
+                "spine_04_latissimus_r": 0.003504873123096015,
+                "clavicle_r": 0.46358507252850245,
+                "upperarm_correctiveRoot_r": 2.993824648215088e-07,
+                "upperarm_out_r": 0.03706382285761863,
+                "upperarm_fwd_r": 0.21792353407703915,
+                "upperarm_in_r": 0.04180987973769198
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1444]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6472534318643617,
+                "clavicle_scap_l": 0.16874937193763748,
+                "upperarm_bck_l": 0.006993548039225359,
+                "clavicle_r": 0.0010761963604748364,
+                "clavicle_scap_r": 0.16891027752662138,
+                "upperarm_out_r": 1.576304194254636e-10,
+                "upperarm_bck_r": 0.007017174114048872
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1445]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6434738138716423,
+                "clavicle_l": 0.0031397181714584005,
+                "clavicle_scap_l": 0.19870264275929028,
+                "upperarm_out_l": 0.001045080828049641,
+                "upperarm_bck_l": 0.011021982769721965,
+                "clavicle_scap_r": 0.1386111412634788,
+                "upperarm_bck_r": 0.00400562033635868
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1446]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.634570765331,
+                "clavicle_l": 0.008213672457861611,
+                "clavicle_scap_l": 0.2265019762627837,
+                "upperarm_out_l": 0.00400278533700698,
+                "upperarm_bck_l": 0.01605860064197159,
+                "clavicle_scap_r": 0.10868050900363962,
+                "upperarm_bck_r": 0.0019716909657366763
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1447]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6172018416198353,
+                "clavicle_l": 0.016589482891308405,
+                "clavicle_out_l": 0.002096813028870876,
+                "clavicle_scap_l": 0.2513269293077524,
+                "upperarm_out_l": 0.008004582890941973,
+                "upperarm_bck_l": 0.023050249308728253,
+                "clavicle_scap_r": 0.08173010095256295
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1448]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5910428162426787,
+                "clavicle_l": 0.03139103563832534,
+                "clavicle_out_l": 0.005702704383170733,
+                "clavicle_scap_l": 0.26979572275127733,
+                "upperarm_out_l": 0.01346075403614483,
+                "upperarm_bck_l": 0.03197713311922287,
+                "clavicle_scap_r": 0.05662983382918014
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1449]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5531553216496317,
+                "clavicle_l": 0.056063947435962526,
+                "clavicle_out_l": 0.010737156293750499,
+                "clavicle_scap_l": 0.2793243733090374,
+                "upperarm_out_l": 0.02173533183588029,
+                "upperarm_bck_l": 0.04180056137595027,
+                "clavicle_scap_r": 0.036058442562624325,
+                "neck_01": 0.0011248655371629075
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1450]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5039174205826474,
+                "clavicle_l": 0.09131517079907635,
+                "clavicle_out_l": 0.017357252893724265,
+                "clavicle_scap_l": 0.27875064818366174,
+                "upperarm_out_l": 0.034057990138598004,
+                "upperarm_bck_l": 0.05254862714439056,
+                "clavicle_scap_r": 0.020700609975181215,
+                "neck_01": 0.0013522802827205611
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1452]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.44520727699853563,
+                "clavicle_l": 0.13504701292605914,
+                "clavicle_out_l": 0.0251127370751973,
+                "clavicle_scap_l": 0.2672866778254401,
+                "upperarm_out_l": 0.051552650455585984,
+                "upperarm_bck_l": 0.06360883977862376,
+                "clavicle_scap_r": 0.010676856205004573,
+                "neck_01": 0.0015079487355535936
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1454]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.38218650367418094,
+                "clavicle_l": 0.1826579693357196,
+                "clavicle_out_l": 0.03356355104966288,
+                "clavicle_scap_l": 0.24555984782226165,
+                "upperarm_out_l": 0.07538702774649511,
+                "upperarm_bck_l": 0.07420569785377448,
+                "clavicle_scap_r": 0.00483177623953086,
+                "neck_01": 0.0016076262783744208
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1456]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.3214316082654134,
+                "clavicle_l": 0.22786934145626214,
+                "clavicle_out_l": 0.04216949490930401,
+                "clavicle_scap_l": 0.21539026943668427,
+                "upperarm_out_l": 0.10684714294618271,
+                "upperarm_fwd_l": 2.87635533311959e-08,
+                "upperarm_bck_l": 0.08312715714704542,
+                "clavicle_scap_r": 0.0015172814372837922,
+                "neck_01": 0.0016476756382709486
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1458]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.26511879418677303,
+                "clavicle_l": 0.2659410312522685,
+                "clavicle_out_l": 0.0500591349763297,
+                "clavicle_scap_l": 0.17902900268940805,
+                "upperarm_out_l": 0.14808450721756167,
+                "upperarm_fwd_l": 0.0015617680054527165,
+                "upperarm_bck_l": 0.08858443932414753,
+                "neck_01": 0.001621322348058907
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1460]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.21389774352516425,
+                "clavicle_l": 0.2948011717923131,
+                "clavicle_out_l": 0.05616769157699289,
+                "clavicle_scap_l": 0.13975703983668908,
+                "upperarm_correctiveRoot_l": 1.4628392434055114e-11,
+                "upperarm_out_l": 0.20148883244418503,
+                "upperarm_fwd_l": 0.0037203763368089315,
+                "upperarm_bck_l": 0.08869334034853392,
+                "neck_01": 0.0014738041246842033
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1462]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.16805612887416477,
+                "clavicle_l": 0.3145575590777773,
+                "clavicle_out_l": 0.059686858025164935,
+                "clavicle_scap_l": 0.10108524581729057,
+                "upperarm_correctiveRoot_l": 3.3800358571706555e-08,
+                "upperarm_out_l": 0.266882719573966,
+                "upperarm_fwd_l": 0.007192400874453085,
+                "upperarm_bck_l": 0.08136977820429474,
+                "neck_01": 0.0011692757525300235
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1465]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.13174048368471392,
+                "clavicle_l": 0.3263853147678497,
+                "clavicle_out_l": 0.06069579670486925,
+                "clavicle_scap_l": 0.06918335908568567,
+                "upperarm_correctiveRoot_l": 3.570062920868838e-08,
+                "upperarm_out_l": 0.3318269793752634,
+                "upperarm_fwd_l": 0.012423263198963726,
+                "upperarm_bck_l": 0.06774474910580577,
+                "neck_01": 1.8376219269656382e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1469]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.10455670105854915,
+                "clavicle_l": 0.33162566374629,
+                "clavicle_out_l": 0.05942540180117069,
+                "clavicle_scap_l": 0.04504353933772607,
+                "upperarm_correctiveRoot_l": 3.719441010831257e-08,
+                "upperarm_out_l": 0.3870312090453675,
+                "upperarm_fwd_l": 0.01988281258671076,
+                "upperarm_bck_l": 0.052434635229775664
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1471]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.08622832154424462,
+                "clavicle_l": 0.3340809832267407,
+                "clavicle_out_l": 0.0568602575560351,
+                "clavicle_scap_l": 0.02822520493624458,
+                "upperarm_correctiveRoot_l": 3.563284875250899e-08,
+                "upperarm_out_l": 0.4253765655954319,
+                "upperarm_fwd_l": 0.030528866071341764,
+                "upperarm_bck_l": 0.03869976543711243
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1474]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.07522491121432164,
+                "clavicle_l": 0.3400318364233248,
+                "clavicle_out_l": 0.053767278384906865,
+                "clavicle_scap_l": 0.017032461590197327,
+                "upperarm_correctiveRoot_l": 3.3490781336554187e-08,
+                "upperarm_out_l": 0.44084217999953235,
+                "upperarm_fwd_l": 0.04516305818224272,
+                "upperarm_bck_l": 0.027938240714693068
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1477]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.0694520366421682,
+                "clavicle_l": 0.3525235757992387,
+                "clavicle_out_l": 0.050091109905084606,
+                "clavicle_scap_l": 0.009017379608531011,
+                "upperarm_correctiveRoot_l": 2.451429496835242e-08,
+                "upperarm_out_l": 0.4354341607746221,
+                "upperarm_fwd_l": 0.06366223295401993,
+                "upperarm_in_l": 2.249229244820986e-07,
+                "upperarm_bck_l": 0.019819254879116066
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1480]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.066515401264662,
+                "clavicle_l": 0.37095278075687027,
+                "clavicle_out_l": 0.04538151711452825,
+                "clavicle_scap_l": 0.00224967128033401,
+                "upperarm_out_l": 0.41261143679373946,
+                "upperarm_fwd_l": 0.08516458105981137,
+                "upperarm_in_l": 0.0036322154312416273,
+                "upperarm_bck_l": 0.013492396298814812
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1483]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.06690696882337863,
+                "clavicle_l": 0.3927411008462299,
+                "clavicle_out_l": 0.04005474801681872,
+                "clavicle_scap_l": 1.083991486998941e-07,
+                "upperarm_out_l": 0.37597054163160076,
+                "upperarm_fwd_l": 0.1086364134589568,
+                "upperarm_in_l": 0.006887430389229795,
+                "upperarm_bck_l": 0.008802688434636004
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1486]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.06887262782606543,
+                "clavicle_l": 0.41768548942698813,
+                "clavicle_out_l": 0.033744838034081764,
+                "upperarm_correctiveRoot_l": 1.268216292241293e-12,
+                "upperarm_out_l": 0.3304371578673375,
+                "upperarm_fwd_l": 0.1337263107267582,
+                "upperarm_in_l": 0.010663167715018582,
+                "upperarm_bck_l": 0.004870408402482134
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1489]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.07207409570385424,
+                "clavicle_pec_l": 1.3522637084373303e-07,
+                "clavicle_l": 0.4451577082362111,
+                "clavicle_out_l": 0.026633226560822933,
+                "upperarm_correctiveRoot_l": 2.4221443833459586e-08,
+                "upperarm_out_l": 0.27997426136291975,
+                "upperarm_fwd_l": 0.15985693454957725,
+                "upperarm_in_l": 0.015115513538392363,
+                "upperarm_bck_l": 0.0011881006004077009
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1493]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.07590633724587394,
+                "clavicle_pec_l": 0.001515043432261816,
+                "clavicle_l": 0.4737681619502705,
+                "clavicle_out_l": 0.018861575800546697,
+                "upperarm_correctiveRoot_l": 1.2115453885900847e-08,
+                "upperarm_out_l": 0.22341472646557242,
+                "upperarm_fwd_l": 0.1864132786682248,
+                "upperarm_in_l": 0.020120827244188195,
+                "upperarm_bck_l": 3.70776076163423e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1551]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.08184376036515574,
+                "clavicle_pec_l": 0.005806530165488773,
+                "clavicle_l": 0.4963547070948273,
+                "clavicle_out_l": 0.011711936013750004,
+                "upperarm_correctiveRoot_l": 3.952842173951456e-11,
+                "upperarm_out_l": 0.1699291051908943,
+                "upperarm_fwd_l": 0.2088843830337503,
+                "upperarm_in_l": 0.02546957809660508
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1555]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.09255091676155577,
+                "clavicle_pec_l": 0.010654320349693458,
+                "clavicle_l": 0.5093203010441092,
+                "clavicle_out_l": 0.004496961625370939,
+                "upperarm_out_l": 0.12852940513594985,
+                "upperarm_fwd_l": 0.22378696938303003,
+                "upperarm_in_l": 0.03066112570029079
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1558]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.10716412026189902,
+                "clavicle_pec_l": 0.016723784193548925,
+                "spine_04_latissimus_l": 7.786379355529134e-11,
+                "clavicle_l": 0.5130727780905077,
+                "clavicle_out_l": 0.0013861382799496965,
+                "upperarm_correctiveRoot_l": 7.488504844848077e-11,
+                "upperarm_out_l": 0.09476225624387126,
+                "upperarm_fwd_l": 0.23194994974286168,
+                "upperarm_in_l": 0.03494097303461307
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1562]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.1271250760570243,
+                "clavicle_pec_l": 0.024995434477592955,
+                "spine_04_latissimus_l": 4.853255416387151e-07,
+                "clavicle_l": 0.50709712187522,
+                "clavicle_out_l": 2.8418016839334968e-08,
+                "upperarm_correctiveRoot_l": 2.153612859597761e-07,
+                "upperarm_out_l": 0.06898387161540298,
+                "upperarm_fwd_l": 0.23363520302673163,
+                "upperarm_in_l": 0.03816256384318353
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1563]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.15324778735255293,
+                "clavicle_pec_l": 0.03819270191359188,
+                "spine_04_latissimus_l": 0.0025301289244051782,
+                "clavicle_l": 0.4841225681495213,
+                "upperarm_correctiveRoot_l": 9.79319210853061e-08,
+                "upperarm_out_l": 0.05351975707985639,
+                "upperarm_fwd_l": 0.22725280244793813,
+                "upperarm_in_l": 0.04113415620021318
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1566]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.18276853844969312,
+                "clavicle_pec_l": 0.05314370852933085,
+                "spine_04_latissimus_l": 0.0034849718590073287,
+                "clavicle_l": 0.4634308752699024,
+                "upperarm_correctiveRoot_l": 1.1041682910209218e-07,
+                "upperarm_out_l": 0.03740505975803574,
+                "upperarm_fwd_l": 0.21790088304006103,
+                "upperarm_in_l": 0.041865852677140526
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1890]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.21606192122963142,
+                "clavicle_pec_l": 0.07113094882533473,
+                "spine_04_latissimus_l": 0.0036835649208477516,
+                "clavicle_l": 0.43913356127185665,
+                "upperarm_correctiveRoot_l": 5.106864529282871e-08,
+                "upperarm_out_l": 0.025620052973444978,
+                "upperarm_fwd_l": 0.20384774344166331,
+                "upperarm_in_l": 0.04052215626857591
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1894]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.25210399064808436,
+                "clavicle_pec_l": 0.09004284369359367,
+                "spine_04_latissimus_l": 8.364888540833386e-08,
+                "clavicle_l": 0.4175285959729712,
+                "upperarm_correctiveRoot_l": 8.780264128612224e-14,
+                "upperarm_out_l": 0.016395582724423628,
+                "upperarm_fwd_l": 0.18691137075228484,
+                "upperarm_in_l": 0.03701753255966916
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1897]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.2891013057501001,
+                "clavicle_pec_l": 0.11182053363028359,
+                "spine_04_latissimus_l": 2.6856125729576593e-07,
+                "clavicle_l": 0.3859204293725838,
+                "upperarm_correctiveRoot_l": 2.8946361640269517e-08,
+                "upperarm_out_l": 0.011197582700202999,
+                "upperarm_fwd_l": 0.16892878850884957,
+                "upperarm_in_l": 0.033031062530360984
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1900]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.32742975938635865,
+                "clavicle_pec_l": 0.13282663285971302,
+                "spine_04_latissimus_l": 3.053969053341938e-07,
+                "clavicle_l": 0.3542090290500272,
+                "upperarm_correctiveRoot_l": 1.005672691645206e-08,
+                "upperarm_out_l": 0.0072090270703034105,
+                "upperarm_fwd_l": 0.15016684167984332,
+                "upperarm_in_l": 0.02815839450012217
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1903]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.36633155288812386,
+                "clavicle_pec_l": 0.14864723211945693,
+                "spine_04_latissimus_l": 0.004570348802760824,
+                "clavicle_l": 0.31888129407799515,
+                "upperarm_out_l": 0.00554692177918647,
+                "upperarm_fwd_l": 0.13185338175727596,
+                "upperarm_in_l": 0.024169268575200905
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1907]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.40685895586509757,
+                "clavicle_pec_l": 0.16414908867487282,
+                "spine_04_latissimus_l": 0.004822082590473939,
+                "clavicle_l": 0.28612805891351123,
+                "upperarm_out_l": 0.003448674634045256,
+                "upperarm_fwd_l": 0.11501118290113255,
+                "upperarm_in_l": 0.01958195642086667
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1910]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.44907192082874164,
+                "clavicle_pec_l": 0.17612903758269918,
+                "spine_04_latissimus_l": 0.004368748925435311,
+                "clavicle_l": 0.25390369546759184,
+                "upperarm_out_l": 0.0019693277028236334,
+                "upperarm_fwd_l": 0.09916181154200175,
+                "upperarm_in_l": 0.015395457950706641
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1913]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.493594939830294,
+                "clavicle_pec_l": 0.18379769174080038,
+                "spine_04_latissimus_l": 0.00363850600431922,
+                "clavicle_l": 0.2225286754972415,
+                "upperarm_out_l": 2.8640694760014523e-08,
+                "upperarm_fwd_l": 0.08473195168180045,
+                "upperarm_in_l": 0.011708206604849876
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1916]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5393835478561619,
+                "clavicle_pec_l": 0.18630576530031176,
+                "spine_04_latissimus_l": 0.002864272124443466,
+                "clavicle_l": 0.19171577743811696,
+                "upperarm_fwd_l": 0.0712566863556319,
+                "upperarm_in_l": 0.008473950925334194
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1919]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5875722083044007,
+                "clavicle_pec_l": 0.18339332009925655,
+                "clavicle_pec_r": 1.0061100840568543e-07,
+                "spine_04_latissimus_l": 0.00208216662057629,
+                "clavicle_l": 0.16215616035646932,
+                "upperarm_fwd_l": 0.059020990414773676,
+                "upperarm_in_l": 0.005775053593514993
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1920]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6372336762283783,
+                "clavicle_pec_l": 0.1743013240168989,
+                "clavicle_pec_r": 0.0018965188318027433,
+                "spine_04_latissimus_l": 0.0013263587469451877,
+                "clavicle_l": 0.13360081928101789,
+                "upperarm_fwd_l": 0.04800885286768272,
+                "upperarm_in_l": 0.003632450027274212
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1923]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6893426355554486,
+                "clavicle_pec_l": 0.1598319124195117,
+                "clavicle_pec_r": 0.0032629719415712024,
+                "spine_04_latissimus_l": 8.782968410622302e-08,
+                "clavicle_l": 0.10702687208739436,
+                "upperarm_fwd_l": 0.03817871683066552,
+                "upperarm_in_l": 0.0023568033357242997
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1929]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.7404200344987472,
+                "clavicle_pec_l": 0.14037592920856146,
+                "clavicle_pec_r": 0.00540522432068225,
+                "spine_04_latissimus_l": 5.0099967351126005e-08,
+                "clavicle_l": 0.08298002366491848,
+                "upperarm_fwd_l": 0.029500050132475152,
+                "upperarm_in_l": 0.001318688074648167
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1932]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.7859023399035683,
+                "clavicle_pec_l": 0.1180728422359,
+                "clavicle_pec_r": 0.009665060709556294,
+                "clavicle_l": 0.06251788160293702,
+                "upperarm_fwd_l": 0.022308659892437348,
+                "clavicle_r": 0.0015332156556008482
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1933]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8224262370095528,
+                "clavicle_pec_l": 0.09565885121831666,
+                "clavicle_pec_r": 0.015421033928578748,
+                "clavicle_l": 0.04544379565689054,
+                "upperarm_fwd_l": 0.01641452407089414,
+                "clavicle_r": 0.0034670673146389047,
+                "upperarm_fwd_r": 0.001168490801128188
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1936]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8472879770738133,
+                "clavicle_pec_l": 0.07566998825585187,
+                "clavicle_pec_r": 0.023808951091611467,
+                "clavicle_l": 0.03241603996025822,
+                "upperarm_fwd_l": 0.011905814427845088,
+                "clavicle_r": 0.006465113448380675,
+                "upperarm_fwd_r": 0.0024461157422392406
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1942]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8498137351144293,
+                "clavicle_pec_l": 0.06269332339940081,
+                "clavicle_pec_r": 0.03755320963119233,
+                "clavicle_l": 0.02433352955113922,
+                "upperarm_fwd_l": 0.009073839437936737,
+                "clavicle_r": 0.011970891842340108,
+                "upperarm_fwd_r": 0.004561471023561384
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1945]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8510630758386999,
+                "clavicle_pec_l": 0.05026440703681961,
+                "clavicle_pec_r": 0.04993543328230464,
+                "clavicle_l": 0.017666032031228563,
+                "upperarm_fwd_l": 0.00672172208305005,
+                "clavicle_r": 0.017695610713751368,
+                "upperarm_fwd_r": 0.006653719014145998
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1946]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8498568484014295,
+                "clavicle_pec_l": 0.03783711154453761,
+                "clavicle_pec_r": 0.06238793448997359,
+                "clavicle_l": 0.011927384418835344,
+                "upperarm_fwd_l": 0.004643421372481558,
+                "clavicle_r": 0.0243349850169817,
+                "upperarm_fwd_r": 0.009012314755760783
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[1948]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8473636988726414,
+                "clavicle_pec_l": 0.023936337904341857,
+                "clavicle_pec_r": 0.07547103789292939,
+                "clavicle_l": 0.006430411448349436,
+                "upperarm_fwd_l": 0.0025559504986400173,
+                "clavicle_r": 0.03238221596494327,
+                "upperarm_fwd_r": 0.011860347418154612
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23281]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.8200132445099845,
+                "clavicle_pec_l": 0.016516426369580058,
+                "clavicle_pec_r": 0.09595680958203906,
+                "clavicle_l": 0.003731654640843707,
+                "upperarm_fwd_l": 0.0013967424143828786,
+                "clavicle_r": 0.04587331959810787,
+                "upperarm_fwd_r": 0.0165118028850621
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23284]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.7855947051133165,
+                "clavicle_pec_l": 0.009836152751476718,
+                "clavicle_pec_r": 0.1181007718544114,
+                "spine_04_latissimus_r": 4.128223828686024e-08,
+                "clavicle_l": 0.00156093360843513,
+                "clavicle_r": 0.0625851472800633,
+                "upperarm_fwd_r": 0.02232220755137768,
+                "upperarm_in_r": 4.0558680998335164e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23285]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.7403968181532276,
+                "clavicle_pec_l": 0.005422632014225432,
+                "clavicle_pec_r": 0.14037315075012963,
+                "spine_04_latissimus_r": 5.420024864572483e-08,
+                "clavicle_r": 0.08298775526833674,
+                "upperarm_fwd_r": 0.029500950862986177,
+                "upperarm_in_r": 0.0013186387508458473
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23288]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6893300333195787,
+                "clavicle_pec_l": 0.0032639885100462307,
+                "clavicle_pec_r": 0.1598301879613326,
+                "spine_04_latissimus_r": 5.893565816091837e-08,
+                "clavicle_r": 0.10703802657548876,
+                "upperarm_fwd_r": 0.03818068037632872,
+                "upperarm_in_r": 0.002357024321566812
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23292]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.6372632669924495,
+                "clavicle_pec_l": 0.0018965407705070383,
+                "clavicle_pec_r": 0.17427697971287096,
+                "spine_04_latissimus_r": 0.0013244979162248373,
+                "clavicle_r": 0.13360397163378296,
+                "upperarm_fwd_r": 0.04800283258011228,
+                "upperarm_in_r": 0.0036319103940523328
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23295]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.5875754100466615,
+                "clavicle_pec_l": 1.0443487886431022e-07,
+                "clavicle_pec_r": 0.18336667790892253,
+                "spine_04_latissimus_r": 0.0020798499743333596,
+                "clavicle_r": 0.16218254941217441,
+                "upperarm_fwd_r": 0.0590202396754356,
+                "upperarm_in_r": 0.0057751685475936655
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23296]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.539412548119631,
+                "clavicle_pec_r": 0.1862643087052399,
+                "spine_04_latissimus_r": 0.0028593536087105293,
+                "clavicle_r": 0.19174361074896698,
+                "upperarm_fwd_r": 0.07124871805715761,
+                "upperarm_in_r": 0.008471460760294135
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23298]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.49360930830971217,
+                "clavicle_pec_r": 0.18374672689526905,
+                "spine_04_latissimus_r": 0.0036310310982264563,
+                "clavicle_r": 0.22257645357642686,
+                "upperarm_out_r": 2.8634130341107886e-08,
+                "upperarm_fwd_r": 0.08473137212589475,
+                "upperarm_in_r": 0.011705079360340345
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23301]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.4491317331128435,
+                "clavicle_pec_r": 0.1761011376493208,
+                "spine_04_latissimus_r": 0.004360231945985267,
+                "clavicle_r": 0.2539069899469175,
+                "upperarm_out_r": 0.001968860473142185,
+                "upperarm_fwd_r": 0.09914210571509191,
+                "upperarm_in_r": 0.01538894115669893
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23304]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.40695868875490404,
+                "clavicle_pec_r": 0.1642197253105958,
+                "spine_04_latissimus_r": 0.004808292473320726,
+                "clavicle_r": 0.2859767713398926,
+                "upperarm_correctiveRoot_r": 3.328651599733891e-13,
+                "upperarm_out_r": 0.0034535776936560248,
+                "upperarm_fwd_r": 0.11499188535552439,
+                "upperarm_in_r": 0.019591059071773626
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23307]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.3662987791536313,
+                "clavicle_pec_r": 0.14881721836407766,
+                "spine_04_latissimus_r": 0.004556907664286227,
+                "clavicle_r": 0.31872157446719623,
+                "upperarm_correctiveRoot_r": 7.948284319813289e-08,
+                "upperarm_out_r": 0.005540491400678484,
+                "upperarm_fwd_r": 0.1317645879496392,
+                "upperarm_in_r": 0.024300361517647813
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23310]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.3272788197709265,
+                "clavicle_pec_r": 0.13274176620624634,
+                "spine_04_latissimus_r": 1.2762704886075008e-06,
+                "clavicle_r": 0.35382143332538996,
+                "upperarm_correctiveRoot_r": 1.1529222774948628e-07,
+                "upperarm_out_r": 0.007201869901222072,
+                "upperarm_fwd_r": 0.14997371919057045,
+                "upperarm_in_r": 0.028981000042928497
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23313]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.28926470059214804,
+                "clavicle_pec_r": 0.11186366481132824,
+                "spine_04_latissimus_r": 1.1545389712985058e-06,
+                "clavicle_r": 0.38584180007951285,
+                "upperarm_correctiveRoot_r": 1.2450387316129376e-07,
+                "upperarm_out_r": 0.01118766141590566,
+                "upperarm_fwd_r": 0.16881920110193496,
+                "upperarm_in_r": 0.03302169295632582
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23316]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.25224506086763254,
+                "clavicle_pec_r": 0.09008915297393136,
+                "spine_04_latissimus_r": 9.774037586726554e-07,
+                "clavicle_r": 0.41746848738813663,
+                "upperarm_correctiveRoot_r": 1.5840466932602077e-07,
+                "upperarm_out_r": 0.016382512428780974,
+                "upperarm_fwd_r": 0.18682543899757625,
+                "upperarm_in_r": 0.03698821153551425
+            }
+        },
+        "SKM_male_FaceMesh_LOD0.vtx[23319]": {
+            "mesh": "SKM_male_FaceMesh_LOD0",
+            "weights": {
+                "spine_04": 0.21620150076590092,
+                "clavicle_pec_r": 0.07119876029786716,
+                "spine_04_latissimus_r": 0.003708264862060732,
+                "clavicle_r": 0.4390438746400269,
+                "upperarm_correctiveRoot_r": 2.42798838967973e-07,
+                "upperarm_out_r": 0.025623564043389613,
+                "upperarm_fwd_r": 0.2037557889837226,
+                "upperarm_in_r": 0.040468003608192915
+            }
+        }
+    },
+    "LOD1_set": {
+        "SKM_male_FaceMesh_LOD1.vtx[434]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.6472535139458411,
+                "clavicle_l": 1.4159508761319436e-08,
+                "clavicle_scap_l": 0.16874906270623105,
+                "upperarm_bck_l": 0.006993531908042481,
+                "clavicle_r": 0.0010762246353879818,
+                "clavicle_scap_r": 0.1689104293495173,
+                "upperarm_out_r": 1.057584160924459e-08,
+                "upperarm_bck_r": 0.007017212719629898
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[435]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.6344829911160522,
+                "clavicle_scap_l": 0.10859034255679595,
+                "upperarm_bck_l": 0.001967810886394184,
+                "clavicle_r": 0.008308041987681059,
+                "clavicle_out_r": 1.8854925159781645e-05,
+                "clavicle_scap_r": 0.226494856103353,
+                "upperarm_out_r": 0.004025911188454177,
+                "upperarm_bck_r": 0.016111191236109587
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[438]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.5909562022685311,
+                "clavicle_scap_l": 0.05663919592330949,
+                "clavicle_r": 0.03157575030898087,
+                "clavicle_out_r": 0.005720821594443602,
+                "clavicle_scap_r": 0.2696625527508963,
+                "upperarm_out_r": 0.013457935829817145,
+                "upperarm_bck_r": 0.03198754132402153
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[442]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.5037996191873899,
+                "clavicle_scap_l": 0.020765714163708607,
+                "clavicle_r": 0.09155758858842607,
+                "clavicle_out_r": 0.01737734709038324,
+                "clavicle_scap_r": 0.27847822086805407,
+                "upperarm_out_r": 0.03410766966846355,
+                "upperarm_bck_r": 0.052532319046937524,
+                "neck_01": 0.0013815213866371426
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[448]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.38257306148262604,
+                "clavicle_scap_l": 0.004885617035754352,
+                "clavicle_r": 0.1823738915998619,
+                "clavicle_out_r": 0.033633430222654616,
+                "clavicle_scap_r": 0.24532304403884486,
+                "upperarm_correctiveRoot_r": 3.6192629577789593e-12,
+                "upperarm_out_r": 0.07549298653025596,
+                "upperarm_fwd_r": 4.4301219675893275e-07,
+                "upperarm_bck_r": 0.07408131456676824,
+                "neck_01": 0.0016362115074180432
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[454]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.2655683958705314,
+                "clavicle_scap_l": 1.4552989130859927e-12,
+                "clavicle_r": 0.2654724155648641,
+                "clavicle_out_r": 0.05013400873521526,
+                "clavicle_scap_r": 0.17904310403209195,
+                "upperarm_correctiveRoot_r": 4.7254353225176585e-07,
+                "upperarm_out_r": 0.14821860490582658,
+                "upperarm_fwd_r": 0.0015697343163736013,
+                "upperarm_in_r": 9.576110793670288e-13,
+                "upperarm_bck_r": 0.08837234297113658,
+                "neck_01": 0.00162092105801546
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[457]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.16834491793598183,
+                "clavicle_r": 0.3141650512979339,
+                "clavicle_out_r": 0.05976619280853052,
+                "clavicle_scap_r": 0.10113854426780156,
+                "upperarm_correctiveRoot_r": 1.7440022105849007e-05,
+                "upperarm_out_r": 0.26711053629426235,
+                "upperarm_fwd_r": 0.007242929686778829,
+                "upperarm_bck_r": 0.08105898723400687,
+                "neck_01": 0.0011554004525985428
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[460]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.10481722194346418,
+                "clavicle_r": 0.33151363319171806,
+                "clavicle_out_r": 0.0594738892580921,
+                "clavicle_scap_r": 0.045174348140992075,
+                "upperarm_correctiveRoot_r": 4.9668194038966375e-06,
+                "upperarm_out_r": 0.3866040901795689,
+                "upperarm_fwd_r": 0.020008974471117377,
+                "upperarm_bck_r": 0.05240286434911061,
+                "neck_01": 1.1646532740343342e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[617]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.07440458698433909,
+                "clavicle_r": 0.3411199448781036,
+                "clavicle_out_r": 0.05352245507371044,
+                "clavicle_scap_r": 0.01677795750354412,
+                "upperarm_correctiveRoot_r": 4.595258131049889e-06,
+                "upperarm_out_r": 0.4412218164142455,
+                "upperarm_fwd_r": 0.04512757918949228,
+                "upperarm_bck_r": 0.02782106469843374
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[620]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.06426624046766426,
+                "clavicle_r": 0.3752678707914073,
+                "clavicle_out_r": 0.04481848441605365,
+                "clavicle_scap_r": 9.711076840839262e-07,
+                "upperarm_correctiveRoot_r": 3.2611281615203747e-06,
+                "upperarm_out_r": 0.4129400820539408,
+                "upperarm_fwd_r": 0.08616736855967753,
+                "upperarm_in_r": 0.0035800077030056147,
+                "upperarm_bck_r": 0.01295571377240528
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[622]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.0653795567502951,
+                "clavicle_r": 0.427451172367113,
+                "clavicle_out_r": 0.03259624957400375,
+                "clavicle_scap_r": 3.586412364328534e-11,
+                "upperarm_correctiveRoot_r": 8.54378122017074e-07,
+                "upperarm_out_r": 0.32159841026734154,
+                "upperarm_fwd_r": 0.13828053169433666,
+                "upperarm_in_r": 0.010261657966035963,
+                "upperarm_bck_r": 0.004431566966887679
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[625]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.07447472126036654,
+                "clavicle_pec_r": 1.9812102160652766e-06,
+                "clavicle_r": 0.47968995058314584,
+                "clavicle_out_r": 0.018220514150757466,
+                "upperarm_correctiveRoot_r": 4.00242985078593e-06,
+                "upperarm_out_r": 0.21763766504817209,
+                "upperarm_fwd_r": 0.18983458510881857,
+                "upperarm_in_r": 0.020136485276153873,
+                "upperarm_bck_r": 9.493251881160575e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[630]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.09261863892268621,
+                "clavicle_pec_r": 0.010668996777529352,
+                "spine_04_latissimus_r": 1.2180315224309282e-05,
+                "clavicle_r": 0.5095401407653889,
+                "clavicle_out_r": 0.0044923689292819475,
+                "upperarm_correctiveRoot_r": 2.1819688819817522e-05,
+                "upperarm_out_r": 0.12798218548935655,
+                "upperarm_fwd_r": 0.2239523588898578,
+                "upperarm_in_r": 0.030711310221855085
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[633]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.1272422051180114,
+                "clavicle_pec_r": 0.025057183913324624,
+                "spine_04_latissimus_r": 6.733026837477037e-06,
+                "clavicle_r": 0.5071255030724574,
+                "clavicle_out_r": 4.9326052573927136e-08,
+                "upperarm_correctiveRoot_r": 7.77018980293354e-06,
+                "upperarm_out_r": 0.06860262717276594,
+                "upperarm_fwd_r": 0.23374540978105213,
+                "upperarm_in_r": 0.0382125183996952
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[634]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.18641140807627954,
+                "clavicle_pec_r": 0.05320069523023833,
+                "spine_04_latissimus_r": 8.298850881893528e-06,
+                "clavicle_r": 0.46357762417831433,
+                "upperarm_correctiveRoot_r": 3.546372367088559e-06,
+                "upperarm_out_r": 0.03707029310148476,
+                "upperarm_fwd_r": 0.2179182164740678,
+                "upperarm_in_r": 0.041809917716366184
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[642]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.252239132231147,
+                "clavicle_pec_r": 0.0900869895923934,
+                "spine_04_latissimus_r": 1.9398694274012693e-05,
+                "clavicle_r": 0.41744751546286896,
+                "upperarm_correctiveRoot_r": 3.6022303546197497e-06,
+                "upperarm_out_r": 0.01639209433535854,
+                "upperarm_fwd_r": 0.1868209619855001,
+                "upperarm_in_r": 0.036990305468103224
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[645]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.3272817741765805,
+                "clavicle_pec_r": 0.1327152981248906,
+                "spine_04_latissimus_r": 3.4816001047926645e-05,
+                "clavicle_r": 0.35379595823998294,
+                "upperarm_correctiveRoot_r": 3.174120932615411e-06,
+                "upperarm_out_r": 0.007212620082716826,
+                "upperarm_fwd_r": 0.14997459515125883,
+                "upperarm_in_r": 0.028981764102589704
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[648]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.4117549848202679,
+                "clavicle_pec_r": 0.16420898531370604,
+                "spine_04_latissimus_r": 2.3096680877192915e-05,
+                "clavicle_r": 0.2859721013671327,
+                "upperarm_correctiveRoot_r": 1.1311991187360463e-06,
+                "upperarm_out_r": 0.003454726857922447,
+                "upperarm_fwd_r": 0.11499177711793074,
+                "upperarm_in_r": 0.019593196643044174
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[651]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.49723996758608663,
+                "clavicle_pec_r": 0.18374668711793207,
+                "spine_04_latissimus_r": 1.978819714880991e-08,
+                "clavicle_r": 0.2225765507670579,
+                "upperarm_out_r": 5.952231864993072e-08,
+                "upperarm_fwd_r": 0.08473156464304098,
+                "upperarm_in_r": 0.011705150575366542
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1057]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.6472535139458411,
+                "clavicle_l": 1.4159508761319436e-08,
+                "clavicle_scap_l": 0.16874906270623105,
+                "upperarm_bck_l": 0.006993531908042481,
+                "clavicle_r": 0.0010762246353879818,
+                "clavicle_scap_r": 0.1689104293495173,
+                "upperarm_out_r": 1.057584160924459e-08,
+                "upperarm_bck_r": 0.007017212719629898
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1058]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.6344989689242164,
+                "clavicle_l": 0.008273831783643906,
+                "clavicle_out_l": 1.8719895898901128e-05,
+                "clavicle_scap_l": 0.22645441539247038,
+                "upperarm_out_l": 0.0040149959729712855,
+                "upperarm_bck_l": 0.0160810912399639,
+                "clavicle_scap_r": 0.10868161458009216,
+                "upperarm_bck_r": 0.0019763622105336354
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1060]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.5910424946155745,
+                "clavicle_l": 0.031393202872208675,
+                "clavicle_out_l": 0.005703124346993637,
+                "clavicle_scap_l": 0.2697923524783203,
+                "upperarm_out_l": 0.013461005886916344,
+                "upperarm_bck_l": 0.03197673668854506,
+                "clavicle_scap_r": 0.056631082810321344,
+                "neck_01": 2.4214573671892946e-10
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1062]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.5039110625769403,
+                "clavicle_l": 0.0913245659866636,
+                "clavicle_out_l": 0.01736105616567705,
+                "clavicle_scap_l": 0.27874124407965406,
+                "upperarm_out_l": 0.03406069171124433,
+                "upperarm_bck_l": 0.05254773734146713,
+                "clavicle_scap_r": 0.020699685381503203,
+                "neck_01": 0.001353956756850456
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1064]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.3821937328809986,
+                "clavicle_l": 0.18265461399843355,
+                "clavicle_out_l": 0.03356630335384926,
+                "clavicle_scap_l": 0.2455469801489991,
+                "upperarm_correctiveRoot_l": 3.1173285002199706e-12,
+                "upperarm_out_l": 0.07539345462526496,
+                "upperarm_fwd_l": 4.0858520681717886e-07,
+                "upperarm_bck_l": 0.074201587794218,
+                "clavicle_scap_r": 0.004833847051433243,
+                "neck_01": 0.001609071558478981
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1066]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.2651234443127308,
+                "clavicle_l": 0.2659373403765217,
+                "clavicle_out_l": 0.050061400243486466,
+                "clavicle_scap_l": 0.17902590137768817,
+                "upperarm_correctiveRoot_l": 2.847995974115026e-07,
+                "upperarm_out_l": 0.14808544859935385,
+                "upperarm_fwd_l": 0.0015618463175808362,
+                "upperarm_in_l": 1.4220123227733037e-12,
+                "upperarm_bck_l": 0.08858204871464202,
+                "clavicle_scap_r": 1.6548449245868675e-08,
+                "neck_01": 0.0016222687085274174
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1068]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.16807910890321026,
+                "clavicle_l": 0.31447885543367377,
+                "clavicle_out_l": 0.05971321712942507,
+                "clavicle_scap_l": 0.10104041615994071,
+                "upperarm_correctiveRoot_l": 1.5488808286222396e-05,
+                "upperarm_out_l": 0.26696115996732106,
+                "upperarm_fwd_l": 0.007199554581315663,
+                "upperarm_in_l": 2.9677641718821474e-11,
+                "upperarm_bck_l": 0.08133395301474419,
+                "neck_01": 0.0011782459724032337
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1069]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.10457119940164467,
+                "clavicle_l": 0.331596710845505,
+                "clavicle_out_l": 0.05943098761348772,
+                "clavicle_scap_l": 0.04504465675396772,
+                "upperarm_correctiveRoot_l": 4.204473981654341e-06,
+                "upperarm_out_l": 0.38703445050004337,
+                "upperarm_fwd_l": 0.019885212863826506,
+                "upperarm_bck_l": 0.0524325658869868,
+                "neck_01": 1.1660556382123112e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1071]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.07524023807015856,
+                "clavicle_l": 0.34001800030993556,
+                "clavicle_out_l": 0.05377090047831194,
+                "clavicle_scap_l": 0.017034420491790554,
+                "upperarm_correctiveRoot_l": 3.76304478587239e-06,
+                "upperarm_out_l": 0.44082199902024527,
+                "upperarm_fwd_l": 0.04517090772388995,
+                "upperarm_bck_l": 0.027939770860882417
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1074]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.06653464142736126,
+                "clavicle_l": 0.3709611034288994,
+                "clavicle_out_l": 0.04538669774305287,
+                "clavicle_scap_l": 0.002248771092047391,
+                "upperarm_correctiveRoot_l": 2.00325826585383e-06,
+                "upperarm_out_l": 0.41256323722923915,
+                "upperarm_fwd_l": 0.08517909955079556,
+                "upperarm_in_l": 0.0036347142704216562,
+                "upperarm_bck_l": 0.013489731999916935
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1078]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.06887458369802063,
+                "clavicle_pec_l": 1.159720671981629e-09,
+                "clavicle_l": 0.4176845513586883,
+                "clavicle_out_l": 0.03374479540895871,
+                "clavicle_scap_l": 1.4543637988913406e-07,
+                "upperarm_correctiveRoot_l": 2.984397389792806e-07,
+                "upperarm_out_l": 0.3304355605026247,
+                "upperarm_fwd_l": 0.13372595100903853,
+                "upperarm_in_l": 0.01066332558443943,
+                "upperarm_bck_l": 0.0048707874023901695
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1080]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.07591429775491466,
+                "clavicle_pec_l": 0.0015177522535255946,
+                "clavicle_l": 0.47375367496360365,
+                "clavicle_out_l": 0.01886362370192013,
+                "upperarm_correctiveRoot_l": 2.1116201751936e-06,
+                "upperarm_out_l": 0.2234229293453533,
+                "upperarm_fwd_l": 0.18640441875326244,
+                "upperarm_in_l": 0.020121187667067386,
+                "upperarm_bck_l": 3.9401775785298865e-09
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1086]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.09258751341177039,
+                "clavicle_pec_l": 0.010665649623449333,
+                "spine_04_latissimus_l": 8.845510560931577e-06,
+                "clavicle_l": 0.5091968065984073,
+                "clavicle_out_l": 0.004518163551278703,
+                "upperarm_correctiveRoot_l": 1.2832565976894037e-05,
+                "upperarm_out_l": 0.12865675036293597,
+                "upperarm_fwd_l": 0.2236994119579222,
+                "upperarm_in_l": 0.03065402641768217
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1093]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.12713775553383866,
+                "clavicle_pec_l": 0.025002290309528767,
+                "spine_04_latissimus_l": 6.17710146440585e-06,
+                "clavicle_l": 0.507057351213092,
+                "clavicle_out_l": 5.525340553354906e-08,
+                "upperarm_correctiveRoot_l": 5.618115210907364e-06,
+                "upperarm_out_l": 0.06902090300933826,
+                "upperarm_fwd_l": 0.2336088998625493,
+                "upperarm_in_l": 0.03816094960156997
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1094]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.18624688059974287,
+                "clavicle_pec_l": 0.05314204652056014,
+                "spine_04_latissimus_l": 7.509875484707971e-06,
+                "clavicle_l": 0.46342523999444213,
+                "upperarm_correctiveRoot_l": 2.7467297378883005e-06,
+                "upperarm_out_l": 0.03741311873007795,
+                "upperarm_fwd_l": 0.21789650620532952,
+                "upperarm_in_l": 0.04186595134462474
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1098]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.2520985895793898,
+                "clavicle_pec_l": 0.09004116743677183,
+                "spine_04_latissimus_l": 1.8436424662081966e-05,
+                "clavicle_l": 0.41750694618597883,
+                "upperarm_correctiveRoot_l": 3.3932917309348703e-06,
+                "upperarm_out_l": 0.016405259403728188,
+                "upperarm_fwd_l": 0.18690679819089062,
+                "upperarm_in_l": 0.03701940948684775
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1103]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.32742967285359414,
+                "clavicle_pec_l": 0.1328110944271539,
+                "spine_04_latissimus_l": 3.298136609230758e-05,
+                "clavicle_l": 0.3541839352038975,
+                "upperarm_correctiveRoot_l": 3.006016887393346e-06,
+                "upperarm_out_l": 0.0072153925066201375,
+                "upperarm_fwd_l": 0.15016141118686444,
+                "upperarm_in_l": 0.0281625064388902
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1106]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.41166959447340434,
+                "clavicle_pec_l": 0.16413812913489928,
+                "spine_04_latissimus_l": 2.391843233464538e-05,
+                "clavicle_l": 0.2861229684323067,
+                "upperarm_correctiveRoot_l": 1.145510646597228e-06,
+                "upperarm_out_l": 0.0034493223494759606,
+                "upperarm_fwd_l": 0.1150109100093992,
+                "upperarm_in_l": 0.019584011657533307
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1110]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.49723314578642497,
+                "clavicle_pec_l": 0.18379815997267068,
+                "spine_04_latissimus_l": 4.3162713387656713e-10,
+                "clavicle_l": 0.22252824362795945,
+                "upperarm_correctiveRoot_l": 8.791283937346584e-18,
+                "upperarm_out_l": 2.8382516862230407e-08,
+                "upperarm_fwd_l": 0.0847321376079458,
+                "upperarm_in_l": 0.011708284190855088
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1117]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.5896573424235281,
+                "clavicle_pec_l": 0.1833909721486597,
+                "clavicle_pec_r": 1.8694177044942983e-07,
+                "spine_04_latissimus_l": 1.9137084917406486e-06,
+                "clavicle_l": 0.1621540845613116,
+                "upperarm_correctiveRoot_l": 2.4590292095000282e-14,
+                "upperarm_out_l": 3.929487607473511e-14,
+                "upperarm_fwd_l": 0.05902031048351003,
+                "upperarm_in_l": 0.005775189732664517
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1118]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.689341027639382,
+                "clavicle_pec_l": 0.15983051191379713,
+                "clavicle_pec_r": 0.0032636782218823344,
+                "spine_04_latissimus_l": 4.434002962490972e-07,
+                "clavicle_l": 0.1070281110016813,
+                "upperarm_fwd_l": 0.03817917970480719,
+                "upperarm_in_l": 0.002356863683488238,
+                "clavicle_r": 1.8443387946823715e-07,
+                "upperarm_fwd_r": 7.926718383661537e-13
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1125]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.7858954313298038,
+                "clavicle_pec_l": 0.11807618738753596,
+                "clavicle_pec_r": 0.009664892008634771,
+                "spine_04_latissimus_l": 1.5779268681385704e-07,
+                "clavicle_l": 0.06252061605265638,
+                "upperarm_fwd_l": 0.02230956723579871,
+                "clavicle_r": 0.0015330275783028212,
+                "upperarm_fwd_r": 1.2066971576603818e-07
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1126]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.8472593266158409,
+                "clavicle_pec_l": 0.07567794307128582,
+                "clavicle_pec_r": 0.02381751525503936,
+                "clavicle_l": 0.03242117795735945,
+                "upperarm_fwd_l": 0.011907631228885508,
+                "clavicle_r": 0.00646894181483007,
+                "upperarm_fwd_r": 0.002447464056759106
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1132]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.8510628305585843,
+                "clavicle_pec_l": 0.05026487410711485,
+                "clavicle_pec_r": 0.049935293795638595,
+                "clavicle_l": 0.017666097527300438,
+                "upperarm_fwd_l": 0.006721782488162685,
+                "clavicle_r": 0.017695441255392096,
+                "upperarm_fwd_r": 0.006653680267807136
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1134]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.8473324656924789,
+                "clavicle_pec_l": 0.023946018621031077,
+                "clavicle_pec_r": 0.07547942167744279,
+                "clavicle_l": 0.006434478752144509,
+                "upperarm_fwd_l": 0.002557369849938564,
+                "clavicle_r": 0.03238793785415998,
+                "upperarm_fwd_r": 0.011862307552804189
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1143]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.785589141695664,
+                "clavicle_pec_l": 0.009836042891226223,
+                "clavicle_pec_r": 0.11810357176516513,
+                "spine_04_latissimus_r": 1.3934320952118085e-07,
+                "clavicle_l": 0.001560774322942764,
+                "upperarm_fwd_l": 1.0928688136943331e-07,
+                "clavicle_r": 0.06258728457151302,
+                "upperarm_fwd_r": 0.02232293612339789
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1144]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.6893287674488782,
+                "clavicle_pec_l": 0.0032647272088294228,
+                "clavicle_pec_r": 0.15982879379892911,
+                "spine_04_latissimus_r": 4.571632241747211e-07,
+                "clavicle_l": 1.680162949678424e-07,
+                "clavicle_r": 0.10703899000423414,
+                "upperarm_fwd_r": 0.03818101380223744,
+                "upperarm_in_r": 0.002357082575495379
+            }
+        },
+        "SKM_male_FaceMesh_LOD1.vtx[1148]": {
+            "mesh": "SKM_male_FaceMesh_LOD1",
+            "weights": {
+                "spine_04": 0.5896577891187013,
+                "clavicle_pec_l": 7.902848403942195e-08,
+                "clavicle_pec_r": 0.18336395379597142,
+                "spine_04_latissimus_r": 1.946686192466773e-06,
+                "clavicle_r": 0.16218108911463056,
+                "upperarm_correctiveRoot_r": 6.959734731499863e-13,
+                "upperarm_out_r": 1.4343082335897655e-12,
+                "upperarm_fwd_r": 0.059019785751774724,
+                "upperarm_in_r": 0.005775356502115365
+            }
+        }
+    },
+    "LOD2_set": {
+        "SKM_male_FaceMesh_LOD2.vtx[0]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.6512582008693899,
+                "clavicle_l": 4.0809848537135415e-05,
+                "clavicle_scap_l": 0.17091521580742436,
+                "upperarm_bck_l": 2.1163010698364734e-05,
+                "clavicle_scap_r": 0.17077271795216786,
+                "upperarm_bck_r": 0.006991892511977365
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.612248476,
+                "clavicle_scap_l": 0.048961223,
+                "clavicle_r": 0.040493188,
+                "clavicle_scap_r": 0.298297113
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[4]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.35835643529952543,
+                "clavicle_scap_l": 8.191144206987148e-10,
+                "clavicle_r": 0.2634073996432965,
+                "clavicle_scap_r": 0.2603318767243164,
+                "upperarm_out_r": 0.11790427571518877,
+                "upperarm_bck_r": 1.179855848158944e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[7]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.22260272134629483,
+                "clavicle_r": 0.34585152912412576,
+                "clavicle_scap_r": 0.12548925743677844,
+                "upperarm_out_r": 0.30605505704258024,
+                "upperarm_bck_r": 1.435050220644289e-06
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[19]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.160638266,
+                "clavicle_r": 0.358977499,
+                "clavicle_out_r": 0.067013536,
+                "upperarm_out_r": 0.41337069900000006
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[22]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.13088406987871606,
+                "clavicle_r": 0.3895408430500508,
+                "upperarm_r": 3.4994160344496095e-08,
+                "upperarm_out_r": 0.367330825545425,
+                "upperarm_fwd_r": 0.11224422654860378
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[28]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.13213849534415048,
+                "clavicle_r": 0.48355815173874983,
+                "upperarm_out_r": 0.18603137529608124,
+                "upperarm_fwd_r": 0.1982719776210185
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[29]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.21498482508882963,
+                "clavicle_pec_r": 0.06928987453475817,
+                "clavicle_r": 0.48780452076666053,
+                "upperarm_out_r": 0.004602544008536428,
+                "upperarm_fwd_r": 0.22331823560121536
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[33]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.35379217555865256,
+                "clavicle_pec_r": 0.14733876263396975,
+                "clavicle_r": 0.34809211866447876,
+                "upperarm_out_r": 7.4097206329639515e-09,
+                "upperarm_fwd_r": 0.1507769357331783
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[34]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.5336463745891235,
+                "clavicle_pec_r": 0.18760617424985554,
+                "clavicle_r": 0.20280187153274953,
+                "upperarm_fwd_r": 0.07594557962827173
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[36]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.7668646743999196,
+                "clavicle_pec_l": 7.421328592300415e-08,
+                "clavicle_pec_r": 0.13181809515912535,
+                "clavicle_r": 0.07471777427844478,
+                "upperarm_fwd_r": 0.02659938194922448
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[40]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.8766991248244576,
+                "clavicle_pec_l": 0.0530102112366732,
+                "clavicle_pec_r": 0.050959567537171145,
+                "clavicle_l": 0.0009661376339453073,
+                "upperarm_fwd_l": 0.00034444764650366885,
+                "clavicle_r": 0.01802051112124905
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1053]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.6512582008693899,
+                "clavicle_l": 4.0809848537135415e-05,
+                "clavicle_scap_l": 0.17091521580742436,
+                "upperarm_bck_l": 2.1163010698364734e-05,
+                "clavicle_scap_r": 0.17077271795216786,
+                "upperarm_bck_r": 0.006991892511977365
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1055]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.6126179109282299,
+                "clavicle_l": 0.04002312759127326,
+                "clavicle_scap_l": 0.2983036118693033,
+                "upperarm_bck_l": 2.9130830416909437e-07,
+                "clavicle_scap_r": 0.04905505830288932
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1058]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.3622466501244447,
+                "clavicle_l": 0.260000304328369,
+                "clavicle_scap_l": 0.26331889370857814,
+                "upperarm_out_l": 0.11443320791043708,
+                "upperarm_bck_l": 8.83703011860559e-07,
+                "clavicle_scap_r": 6.02251592089835e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1062]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.2150034437562678,
+                "clavicle_l": 0.3239990854187698,
+                "clavicle_scap_l": 0.10900397889518858,
+                "upperarm_out_l": 0.3519934919297738
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1072]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.1380186934123178,
+                "clavicle_l": 0.3560014276271083,
+                "upperarm_out_l": 0.44099101721911105,
+                "upperarm_fwd_l": 0.06498773277804763,
+                "upperarm_bck_l": 1.1289634152650833e-06
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1074]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.144854567,
+                "clavicle_l": 0.4025963000000001,
+                "upperarm_out_l": 0.336666589,
+                "upperarm_fwd_l": 0.115882544
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1077]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.15698341068607388,
+                "clavicle_l": 0.47399904910022184,
+                "upperarm_l": 2.8294213064410086e-07,
+                "upperarm_out_l": 0.1830243549016399,
+                "upperarm_fwd_l": 0.1859929023699337
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1078]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.2213833827618962,
+                "clavicle_pec_l": 0.07218558250976091,
+                "clavicle_l": 0.4837609702678558,
+                "upperarm_l": 6.919538397730189e-09,
+                "upperarm_out_l": 0.004476940391001724,
+                "upperarm_fwd_l": 0.21819311714994696
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1083]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.3557564627442671,
+                "clavicle_pec_l": 0.14930463889957257,
+                "clavicle_l": 0.3450049578668715,
+                "upperarm_out_l": 7.170999676867913e-09,
+                "upperarm_fwd_l": 0.1499339333183895
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1084]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.5336354412467317,
+                "clavicle_pec_l": 0.18767115101013826,
+                "clavicle_l": 0.20275006444880006,
+                "upperarm_fwd_l": 0.0759433432943299
+            }
+        },
+        "SKM_male_FaceMesh_LOD2.vtx[1086]": {
+            "mesh": "SKM_male_FaceMesh_LOD2",
+            "weights": {
+                "spine_04": 0.7669404742684169,
+                "clavicle_pec_l": 0.1317785581336447,
+                "clavicle_l": 0.07469106459946459,
+                "upperarm_fwd_l": 0.026589902998473764
+            }
+        }
+    },
+    "LOD3_set": {
+        "SKM_male_FaceMesh_LOD3.vtx[0]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.6126179109282299,
+                "clavicle_l": 0.04002312759127326,
+                "clavicle_scap_l": 0.2983036118693033,
+                "upperarm_bck_l": 2.9130830416909437e-07,
+                "clavicle_scap_r": 0.04905505830288932
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[1]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.6512582008693899,
+                "clavicle_l": 4.0809848537135415e-05,
+                "clavicle_scap_l": 0.17091521580742436,
+                "upperarm_bck_l": 2.1163010698364734e-05,
+                "clavicle_scap_r": 0.17077271795216786,
+                "upperarm_bck_r": 0.006991892511977365
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[5]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.3622466501244447,
+                "clavicle_l": 0.260000304328369,
+                "clavicle_scap_l": 0.26331889370857814,
+                "upperarm_out_l": 0.11443320791043708,
+                "upperarm_bck_l": 8.83703011860559e-07,
+                "clavicle_scap_r": 6.02251592089835e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[103]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.6512582008693899,
+                "clavicle_l": 4.0809848537135415e-05,
+                "clavicle_scap_l": 0.17091521580742436,
+                "upperarm_bck_l": 2.1163010698364734e-05,
+                "clavicle_scap_r": 0.17077271795216786,
+                "upperarm_bck_r": 0.006991892511977365
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[104]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.612248476,
+                "clavicle_scap_l": 0.048961223,
+                "clavicle_r": 0.040493188,
+                "clavicle_scap_r": 0.298297113
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[105]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.35835643529952543,
+                "clavicle_scap_l": 8.191144206987148e-10,
+                "clavicle_r": 0.2634073996432965,
+                "clavicle_scap_r": 0.2603318767243164,
+                "upperarm_out_r": 0.11790427571518877,
+                "upperarm_bck_r": 1.179855848158944e-08
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[109]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.22260272134629483,
+                "clavicle_r": 0.34585152912412576,
+                "clavicle_scap_r": 0.12548925743677844,
+                "upperarm_out_r": 0.30605505704258024,
+                "upperarm_bck_r": 1.435050220644289e-06
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[110]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.160638266,
+                "clavicle_r": 0.358977499,
+                "clavicle_out_r": 0.067013536,
+                "upperarm_out_r": 0.41337069900000006
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[114]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.13088406987871606,
+                "clavicle_r": 0.3895408430500508,
+                "upperarm_r": 3.4994160344496095e-08,
+                "upperarm_out_r": 0.367330825545425,
+                "upperarm_fwd_r": 0.11224422654860378
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[117]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.13213849534415048,
+                "clavicle_r": 0.48355815173874983,
+                "upperarm_out_r": 0.18603137529608124,
+                "upperarm_fwd_r": 0.1982719776210185
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[122]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.21498482508882963,
+                "clavicle_pec_r": 0.06928987453475817,
+                "clavicle_r": 0.48780452076666053,
+                "upperarm_out_r": 0.004602544008536428,
+                "upperarm_fwd_r": 0.22331823560121536
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[123]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.35379217555865256,
+                "clavicle_pec_r": 0.14733876263396975,
+                "clavicle_r": 0.34809211866447876,
+                "upperarm_out_r": 7.4097206329639515e-09,
+                "upperarm_fwd_r": 0.1507769357331783
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[126]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.5336463745891235,
+                "clavicle_pec_r": 0.18760617424985554,
+                "clavicle_r": 0.20280187153274953,
+                "upperarm_fwd_r": 0.07594557962827173
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[129]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.7668646743999196,
+                "clavicle_pec_l": 7.421328592300415e-08,
+                "clavicle_pec_r": 0.13181809515912535,
+                "clavicle_r": 0.07471777427844478,
+                "upperarm_fwd_r": 0.02659938194922448
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[131]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.8766991248244576,
+                "clavicle_pec_l": 0.0530102112366732,
+                "clavicle_pec_r": 0.050959567537171145,
+                "clavicle_l": 0.0009661376339453073,
+                "upperarm_fwd_l": 0.00034444764650366885,
+                "clavicle_r": 0.01802051112124905
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[137]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.7669404742684169,
+                "clavicle_pec_l": 0.1317785581336447,
+                "clavicle_l": 0.07469106459946459,
+                "upperarm_fwd_l": 0.026589902998473764
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[138]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.5336354412467317,
+                "clavicle_pec_l": 0.18767115101013826,
+                "clavicle_l": 0.20275006444880006,
+                "upperarm_fwd_l": 0.0759433432943299
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[141]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.3557564627442671,
+                "clavicle_pec_l": 0.14930463889957257,
+                "clavicle_l": 0.3450049578668715,
+                "upperarm_out_l": 7.170999676867913e-09,
+                "upperarm_fwd_l": 0.1499339333183895
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[144]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.2213833827618962,
+                "clavicle_pec_l": 0.07218558250976091,
+                "clavicle_l": 0.4837609702678558,
+                "upperarm_l": 6.919538397730189e-09,
+                "upperarm_out_l": 0.004476940391001724,
+                "upperarm_fwd_l": 0.21819311714994696
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[145]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.15698341068607388,
+                "clavicle_l": 0.47399904910022184,
+                "upperarm_l": 2.8294213064410086e-07,
+                "upperarm_out_l": 0.1830243549016399,
+                "upperarm_fwd_l": 0.1859929023699337
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[148]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.144854567,
+                "clavicle_l": 0.4025963000000001,
+                "upperarm_out_l": 0.336666589,
+                "upperarm_fwd_l": 0.115882544
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[151]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.1380186934123178,
+                "clavicle_l": 0.3560014276271083,
+                "upperarm_out_l": 0.44099101721911105,
+                "upperarm_fwd_l": 0.06498773277804763,
+                "upperarm_bck_l": 1.1289634152650833e-06
+            }
+        },
+        "SKM_male_FaceMesh_LOD3.vtx[156]": {
+            "mesh": "SKM_male_FaceMesh_LOD3",
+            "weights": {
+                "spine_04": 0.2150034437562678,
+                "clavicle_l": 0.3239990854187698,
+                "clavicle_scap_l": 0.10900397889518858,
+                "upperarm_out_l": 0.3519934919297738
+            }
+        }
+    },
+    "LOD4_set": {
+        "SKM_male_FaceMesh_LOD4.vtx[105]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "pelvis": 5.93696256054338e-07,
+                "spine_04": 0.6496818339908657,
+                "clavicle_scap_l": 0.17224748510751833,
+                "upperarm_l": 9.387449256811054e-05,
+                "upperarm_out_l": 5.939576428946818e-05,
+                "clavicle_scap_r": 0.17088780030488654,
+                "upperarm_bck_r": 0.007029016643615878
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[106]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.4908067388247018,
+                "clavicle_scap_l": 0.4059415223622282,
+                "upperarm_l": 0.06115309471430435,
+                "upperarm_out_l": 0.04209864409876567
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[107]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.19610085302907215,
+                "clavicle_scap_l": 0.3918257762638323,
+                "upperarm_l": 0.09920969562133926,
+                "upperarm_out_l": 0.3128636750857563
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[109]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.139003103131215,
+                "clavicle_scap_l": 0.3840000350307538,
+                "upperarm_l": 0.10700012847100741,
+                "upperarm_out_l": 0.36999673336702354
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[110]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.17648385635149577,
+                "clavicle_scap_l": 0.4747506301072952,
+                "upperarm_l": 0.16914438548514354,
+                "upperarm_out_l": 0.17962112805606545
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[114]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.28223437244133665,
+                "clavicle_scap_l": 0.462973574059125,
+                "upperarm_l": 0.24913103640103307,
+                "upperarm_out_l": 0.005661017098505324
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[115]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.5809723699799733,
+                "clavicle_scap_l": 0.28112809294125257,
+                "upperarm_l": 0.13783207251913454,
+                "upperarm_out_l": 1.8537103692913243e-05,
+                "clavicle_out_r": 4.892745594661469e-05
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[116]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.6951508214522832,
+                "clavicle_scap_l": 0.0015193865165929732,
+                "upperarm_l": 0.15875643357281544,
+                "upperarm_out_l": 0.03969349731849417,
+                "clavicle_out_r": 0.10487986113981433
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[118]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_02": 1.3288202398510934e-09,
+                "spine_04": 0.8769757616724966,
+                "clavicle_out_l": 0.018203552596646907,
+                "clavicle_scap_l": 3.2890727564926016e-09,
+                "upperarm_l": 0.052623589584239586,
+                "upperarm_out_l": 0.0002647376057337896,
+                "clavicle_out_r": 0.0006995010569378595,
+                "upperarm_r": 0.051232852866052156
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[119]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.6948834231733148,
+                "clavicle_out_l": 0.10500620549135403,
+                "clavicle_scap_r": 0.001559419554538027,
+                "upperarm_r": 0.15818514697662645,
+                "upperarm_out_r": 0.03973139203020014,
+                "upperarm_bck_r": 0.0006344127739663857
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[122]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.5791021070573742,
+                "clavicle_out_l": 6.991966368341383e-05,
+                "clavicle_scap_r": 0.28201999127432875,
+                "upperarm_r": 0.023816730927367784,
+                "upperarm_out_r": 2.6455632364072012e-05,
+                "upperarm_bck_r": 0.11496479544488167
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[123]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_02": 1.4187056499401781e-09,
+                "spine_04": 0.273981280913556,
+                "clavicle_scap_r": 0.46946409606577066,
+                "upperarm_r": 0.050308804241461266,
+                "upperarm_out_r": 0.0057692494900075525,
+                "upperarm_bck_r": 0.20047656787049903
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[124]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_02": 4.335422228555137e-08,
+                "spine_04": 0.14904774768306853,
+                "clavicle_scap_r": 0.4844529402896643,
+                "upperarm_r": 4.931312781313023e-07,
+                "upperarm_out_r": 0.1816303410942861,
+                "upperarm_bck_r": 0.1848684344474807
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[128]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.135184821809417,
+                "clavicle_scap_r": 0.37396858789468573,
+                "upperarm_r": 6.186393570134027e-07,
+                "upperarm_out_r": 0.3863147786220338,
+                "upperarm_bck_r": 0.10453119303450649
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[129]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.20069209700489776,
+                "clavicle_scap_r": 0.4247838523208289,
+                "upperarm_r": 0.00020923905534039924,
+                "upperarm_out_r": 0.2693697780918183,
+                "upperarm_bck_r": 0.10494503352711482
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[132]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "spine_04": 0.4897053198455689,
+                "clavicle_scap_r": 0.40615093687791143,
+                "upperarm_out_r": 0.042796413686493937,
+                "upperarm_bck_r": 0.06134732959002568
+            }
+        },
+        "SKM_male_FaceMesh_LOD4.vtx[133]": {
+            "mesh": "SKM_male_FaceMesh_LOD4",
+            "weights": {
+                "pelvis": 5.93696256054338e-07,
+                "spine_04": 0.6496818339908657,
+                "clavicle_scap_l": 0.17224748510751833,
+                "upperarm_l": 9.387449256811054e-05,
+                "upperarm_out_l": 5.939576428946818e-05,
+                "clavicle_scap_r": 0.17088780030488654,
+                "upperarm_bck_r": 0.007029016643615878
+            }
+        }
+    }
+}
