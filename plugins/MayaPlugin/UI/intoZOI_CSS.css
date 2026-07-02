@@ -46,7 +46,7 @@ QLabel#inZOILogo {
 
 /* DCCToolLogo QLabel 배경 및 투명도 */
 QLabel#DCCToolLogo {
-    image: url('UI/Source/Maya_Icon.svg');
+    image: url('UI/Source/Blender_Icon.svg');
     padding: 15px 0px 15px 0px;
     background: transparent;
 }
@@ -85,7 +85,13 @@ QLabel#VersionLabel {
 
 QLabel#CHASetupLabel,
 QLabel#SkinningTestLabel,
-QLabel#ShortcutsLabel {
+QLabel#ShortcutsLabel,
+QLabel#Body_CHASetupLabel,
+QLabel#Body_SkinningTestLabel,
+QLabel#Body_ShortcutsLabel,
+QLabel#Face_CHASetupLabel,
+QLabel#Face_SkinningTestLabel,
+QLabel#Face_ShortcutsLabel {
     font-family: 'Pretendard', sans-serif;
     font-weight: 700;           /* Bold 스타일 */
     font-size: 20px;             /* 폰트 크기 20px */
@@ -116,12 +122,20 @@ QPushButton {
 }
 
 QWidget#ApplyTestAnimGrp QPushButton:hover,
-QWidget#ViewModeGrp QPushButton:hover {
+QWidget#ViewModeGrp QPushButton:hover,
+QWidget#Body_ApplyTestAnimGrp QPushButton:hover,
+QWidget#Body_ViewModeGrp QPushButton:hover,
+QWidget#Face_ApplyTestAnimGrp QPushButton:hover,
+QWidget#Face_ViewModeGrp QPushButton:hover {
     background-color: #D6EEFF;
 }
 
 QWidget#ApplyTestAnimGrp QPushButton:pressed,
-QWidget#ViewModeGrp QPushButton:pressed {
+QWidget#ViewModeGrp QPushButton:pressed,
+QWidget#Body_ApplyTestAnimGrp QPushButton:pressed,
+QWidget#Body_ViewModeGrp QPushButton:pressed,
+QWidget#Face_ApplyTestAnimGrp QPushButton:pressed,
+QWidget#Face_ViewModeGrp QPushButton:pressed {
     background-color: #A9D6FF;
 }
 
@@ -270,7 +284,22 @@ QPushButton#ChildBtn,
 QPushButton#ImportOutfitBtn,
 QPushButton#ImportSampleOutfitBtn,
 QPushButton#SelectionCopySkinWeightBtn,
-QPushButton#CopySkinWeightBtn {
+QPushButton#CopySkinWeightBtn,
+QPushButton#Body_MaleBtn,
+QPushButton#Body_FemaleBtn,
+QPushButton#Body_ChildBtn,
+QPushButton#Body_ImportOutfitBtn,
+QPushButton#Body_NeckLineMatchBtn,
+QPushButton#Body_SelectionCopySkinWeightBtn,
+QPushButton#Face_MaleBtn,
+QPushButton#Face_FemaleBtn,
+QPushButton#Face_ChildBtn,
+QPushButton#Face_ImportOutfitBtn,
+QPushButton#Face_MaterialCleanupBtn,
+QPushButton#Face_AttachToFaceBtn,
+QPushButton#Face_ApplyNecklineSkinWeightsBtn,
+QPushButton#OpenModKitAssetsBtn,
+QPushButton#Face_OpenModKitAssetsBtn {
     /* 배경 및 테두리 */
     background-color: #FFFFFF;
     border: none;
@@ -295,7 +324,22 @@ QPushButton#ChildBtn:hover,
 QPushButton#ImportOutfitBtn:hover,
 QPushButton#ImportSampleOutfitBtn:hover,
 QPushButton#SelectionCopySkinWeightBtn:hover,
-QPushButton#CopySkinWeightBtn:hover {
+QPushButton#CopySkinWeightBtn:hover,
+QPushButton#Body_MaleBtn:hover,
+QPushButton#Body_FemaleBtn:hover,
+QPushButton#Body_ChildBtn:hover,
+QPushButton#Body_ImportOutfitBtn:hover,
+QPushButton#Body_NeckLineMatchBtn:hover,
+QPushButton#Body_SelectionCopySkinWeightBtn:hover,
+QPushButton#Face_MaleBtn:hover,
+QPushButton#Face_FemaleBtn:hover,
+QPushButton#Face_ChildBtn:hover,
+QPushButton#Face_ImportOutfitBtn:hover,
+QPushButton#Face_MaterialCleanupBtn:hover,
+QPushButton#Face_AttachToFaceBtn:hover,
+QPushButton#Face_ApplyNecklineSkinWeightsBtn:hover,
+QPushButton#OpenModKitAssetsBtn:hover,
+QPushButton#Face_OpenModKitAssetsBtn:hover {
     background-color: #D6EEFF;
     border: none;
 }
@@ -307,7 +351,22 @@ QPushButton#ChildBtn:pressed,
 QPushButton#ImportOutfitBtn:pressed,
 QPushButton#ImportSampleOutfitBtn:pressed,
 QPushButton#SelectionCopySkinWeightBtn:pressed,
-QPushButton#CopySkinWeightBtn:pressed {
+QPushButton#CopySkinWeightBtn:pressed,
+QPushButton#Body_MaleBtn:pressed,
+QPushButton#Body_FemaleBtn:pressed,
+QPushButton#Body_ChildBtn:pressed,
+QPushButton#Body_ImportOutfitBtn:pressed,
+QPushButton#Body_NeckLineMatchBtn:pressed,
+QPushButton#Body_SelectionCopySkinWeightBtn:pressed,
+QPushButton#Face_MaleBtn:pressed,
+QPushButton#Face_FemaleBtn:pressed,
+QPushButton#Face_ChildBtn:pressed,
+QPushButton#Face_ImportOutfitBtn:pressed,
+QPushButton#Face_MaterialCleanupBtn:pressed,
+QPushButton#Face_AttachToFaceBtn:pressed,
+QPushButton#Face_ApplyNecklineSkinWeightsBtn:pressed,
+QPushButton#OpenModKitAssetsBtn:pressed,
+QPushButton#Face_OpenModKitAssetsBtn:pressed {
     background-color: #D6EEFF;
     border: none;
 }
@@ -318,13 +377,30 @@ QPushButton#ChildBtn:disabled,
 QPushButton#ImportOutfitBtn:disabled,
 QPushButton#ImportSampleOutfitBtn:disabled,
 QPushButton#SelectionCopySkinWeightBtn:disabled,
-QPushButton#CopySkinWeightBtn:disabled {
+QPushButton#CopySkinWeightBtn:disabled,
+QPushButton#Body_MaleBtn:disabled,
+QPushButton#Body_FemaleBtn:disabled,
+QPushButton#Body_ChildBtn:disabled,
+QPushButton#Body_ImportOutfitBtn:disabled,
+QPushButton#Body_NeckLineMatchBtn:disabled,
+QPushButton#Body_SelectionCopySkinWeightBtn:disabled,
+QPushButton#Face_MaleBtn:disabled,
+QPushButton#Face_FemaleBtn:disabled,
+QPushButton#Face_ChildBtn:disabled,
+QPushButton#Face_ImportOutfitBtn:disabled,
+QPushButton#Face_MaterialCleanupBtn:disabled,
+QPushButton#Face_AttachToFaceBtn:disabled,
+QPushButton#Face_ApplyNecklineSkinWeightsBtn:disabled,
+QPushButton#OpenModKitAssetsBtn:disabled,
+QPushButton#Face_OpenModKitAssetsBtn:disabled {
     background-color: rgba(255, 255, 255, 0.4);
     color: rgba(103, 106, 125, 0.4);
     opacity: 0.3;
 }
 
-QPushButton#ExportAssetBtn {
+QPushButton#ExportAssetBtn,
+QPushButton#Body_ExportAssetBtn,
+QPushButton#Face_ExportAssetBtn {
     /* 배경 및 테두리 */
     background-color: #82C1FA;
     border: none;
@@ -341,17 +417,23 @@ QPushButton#ExportAssetBtn {
     qproperty-alignment: 'AlignCenter';
 }
 
-QPushButton#ExportAssetBtn:hover {
+QPushButton#ExportAssetBtn:hover,
+QPushButton#Body_ExportAssetBtn:hover,
+QPushButton#Face_ExportAssetBtn:hover {
     background-color: #1B7FF5;
     border: none;
 }
 
-QPushButton#ExportAssetBtn:pressed {
+QPushButton#ExportAssetBtn:pressed,
+QPushButton#Body_ExportAssetBtn:pressed,
+QPushButton#Face_ExportAssetBtn:pressed {
     background-color: #1B7FF5;
     border: none;
 }
 
-QPushButton#ExportAssetBtn:disabled {
+QPushButton#ExportAssetBtn:disabled,
+QPushButton#Body_ExportAssetBtn:disabled,
+QPushButton#Face_ExportAssetBtn:disabled {
     background-color: rgba(161, 212, 253, 0.4);
     color: rgba(255, 255, 255, 0.4);
     opacity: 0.3;
@@ -370,7 +452,15 @@ QFrame#CategoryLine {
 QFrame#ImportGrpLine,
 QFrame#SetupLine,
 QFrame#SkinningTestLine,
-QFrame#ExportLine {
+QFrame#ExportLine,
+QFrame#Body_ImportGrpLine,
+QFrame#Body_SetupLine,
+QFrame#Body_SkinningTestLine,
+QFrame#Body_ExportLine,
+QFrame#Face_ImportGrpLine,
+QFrame#Face_SetupLine,
+QFrame#Face_SkinningTestLine,
+QFrame#Face_ExportLine {
     border: 2px solid #DEE3EB;
     height: 2px; /* 라인의 높이를 명시적으로 지정 */
 }

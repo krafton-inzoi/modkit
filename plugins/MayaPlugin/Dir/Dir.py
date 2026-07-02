@@ -5,6 +5,7 @@ CurrentDir = os.path.dirname(os.path.dirname(file_path))
 
 PluginDir = CurrentDir + r"\Plugins"
 ImportExportSettingsDir = CurrentDir + r"\ImportExportSettings"
+ModKitAssetsDir = CurrentDir + r"\ModKitAssets"
 UIDir = CurrentDir + r"\UI"
 UIImgDir = UIDir + r"\img"
 UISourceDir = UIDir + r"\Source"
@@ -14,6 +15,7 @@ FBXExportPreset = ImportExportSettingsDir + r"\inZOI_Export_FBX.fbxexportpreset"
 
 BodyDataDir = CurrentDir + r"\BodyData"
 FaceDataDir = CurrentDir + r"\FaceData"
+NeckLineDataDir = CurrentDir + r"\NeckLineData"
 BaseBonesDir = CurrentDir + r"\BaseBones"
 ClothDataDir = CurrentDir + r"\ClothData"
 ClothDataDir_Male = ClothDataDir + r"\Male"
@@ -25,10 +27,10 @@ FemaleBody = BodyDataDir + r"\FemaleBody.fbx"
 ChildBody = BodyDataDir + r"\ChildBody.fbx"
 BabyBody = BodyDataDir + r"\BabyBody.fbx"
 
-MaleFace = FaceDataDir + r"\MaleFace.fbx"
-FemaleFace = FaceDataDir + r"\FemaleFace.fbx"
-ChildFace = FaceDataDir + r"\ChildFace.fbx"
-BabyFace = FaceDataDir + r"\BabyFace.fbx"
+# Face material assignment / neckline weight JSONs (added for Face tab)
+FaceMaterialAssignLOD457 = FaceDataDir + r"\face_material_assign_lod457.json"
+MaleNeckLineWeights      = NeckLineDataDir + r"\male_neckLine_skinWeights.json"
+FemaleNeckLineWeights    = NeckLineDataDir + r"\female_neckLine_skinWeights.json"
 
 MaleBodyBones = BaseBonesDir + r"\MBodyBones.fbx"
 FemaleBodyBones = BaseBonesDir + r"\FBodyBones.fbx"

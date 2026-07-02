@@ -533,20 +533,40 @@ class intoZOI(QtWidgets.QMainWindow):
         """
         Assign icons and button styles that are not stored in the .ui file.
         """
-        # Character import buttons
+        # Character import buttons (Dress tab — root level)
         self.tool.MaleBtn.setIcon(QtGui.QIcon(MaleIcon))
         self.tool.FemaleBtn.setIcon(QtGui.QIcon(FemaleIcon))
         self.tool.ChildBtn.setIcon(QtGui.QIcon(ChildIcon))
 
-        # File I/O buttons
+        # File I/O buttons (Dress tab — root level)
         self.tool.ImportOutfitBtn.setIcon(QtGui.QIcon(ImportIcon))
         self.tool.ImportSampleOutfitBtn.setIcon(QtGui.QIcon(ImportIcon))
         self.tool.CopySkinWeightBtn.setIcon(QtGui.QIcon(CopyIcon))
         self.tool.SelectionCopySkinWeightBtn.setIcon(QtGui.QIcon(SelCopyIcon))
         self.tool.ExportAssetBtn.setIcon(QtGui.QIcon(ExportIcon))
 
+        # Body tab / Face tab — character / file I/O buttons
+        # (these widgets are only present in the new UI; safe-no-op if missing)
+        for btn_name, icon_path in {
+            "Body_MaleBtn":                    MaleIcon,
+            "Body_FemaleBtn":                  FemaleIcon,
+            "Body_ChildBtn":                   ChildIcon,
+            "Body_ImportOutfitBtn":            ImportIcon,
+            "Body_SelectionCopySkinWeightBtn": SelCopyIcon,
+            "Body_ExportAssetBtn":             ExportIcon,
+            "Face_MaleBtn":                    MaleIcon,
+            "Face_FemaleBtn":                  FemaleIcon,
+            "Face_ChildBtn":                   ChildIcon,
+            "Face_ImportOutfitBtn":            ImportIcon,
+            "Face_ExportAssetBtn":             ExportIcon,
+        }.items():
+            btn = self.tool.findChild(QtWidgets.QPushButton, btn_name)
+            if btn:
+                btn.setIcon(QtGui.QIcon(icon_path))
+
         # Animation buttons: map each to its specific icon
         animation_icons = {
+            # Dress (root level)
             "Default": AnimIcon_Default_Pose,
             "Standing1": AnimIcon_Standing_1,
             "Standing2": AnimIcon_Standing_2,
@@ -558,6 +578,30 @@ class intoZOI(QtWidgets.QMainWindow):
             "Sitting": AnimIcon_Sitting,
             "Confidently": AnimIcon_Confidently,
             "HandOnHip": AnimIcon_Hand_On_Hip,
+            # Body tab
+            "Body_Default": AnimIcon_Default_Pose,
+            "Body_Standing1": AnimIcon_Standing_1,
+            "Body_Standing2": AnimIcon_Standing_2,
+            "Body_Walking": AnimIcon_Walking,
+            "Body_Running": AnimIcon_Running,
+            "Body_PoseForPhoto": AnimIcon_Pose_For_Photo,
+            "Body_Dancing1": AnimIcon_Dancing_1,
+            "Body_Dancing3": AnimIcon_Dancing_3,
+            "Body_Sitting": AnimIcon_Sitting,
+            "Body_Confidently": AnimIcon_Confidently,
+            "Body_HandOnHip": AnimIcon_Hand_On_Hip,
+            # Face tab
+            "Face_Default": AnimIcon_Default_Pose,
+            "Face_Standing1": AnimIcon_Standing_1,
+            "Face_Standing2": AnimIcon_Standing_2,
+            "Face_Walking": AnimIcon_Walking,
+            "Face_Running": AnimIcon_Running,
+            "Face_PoseForPhoto": AnimIcon_Pose_For_Photo,
+            "Face_Dancing1": AnimIcon_Dancing_1,
+            "Face_Dancing3": AnimIcon_Dancing_3,
+            "Face_Sitting": AnimIcon_Sitting,
+            "Face_Confidently": AnimIcon_Confidently,
+            "Face_HandOnHip": AnimIcon_Hand_On_Hip,
         }
         for btn_name, icon_path in animation_icons.items():
             btn = self.tool.findChild(QtWidgets.QPushButton, btn_name)
@@ -617,6 +661,7 @@ class intoZOI(QtWidgets.QMainWindow):
         self.setup_export_asset_btn()
         self.setup_optimize_skin_weight_btn()
         self.setup_clear_skin_weight_btn()
+        self.setup_face_tab_buttons()
 
         self.setup_sets_area_buttons()
 
@@ -637,8 +682,12 @@ class intoZOI(QtWidgets.QMainWindow):
         self.SetsArea = self.tool.findChild(QtWidgets.QStackedWidget, "SetsArea")
         self.DressAreaPage = self.tool.findChild(QtWidgets.QWidget, "DressAreaPage")
         self.HairAreaPage = self.tool.findChild(QtWidgets.QWidget, "HairAreaPage")
+        self.BodyAreaPage = self.tool.findChild(QtWidgets.QWidget, "BodyAreaPage")
+        self.FaceAreaPage = self.tool.findChild(QtWidgets.QWidget, "FaceAreaPage")
         dress_btn = self.tool.findChild(QtWidgets.QPushButton, "DressBtn")
         hair_btn = self.tool.findChild(QtWidgets.QPushButton, "HairBtn")
+        body_btn = self.tool.findChild(QtWidgets.QPushButton, "BodyBtn")
+        face_btn = self.tool.findChild(QtWidgets.QPushButton, "FaceBtn")
         self.import_button = self.tool.findChild(QtWidgets.QPushButton, "ImportOutfitBtn")
         self.shortcuts_layout = self.tool.findChild(QtWidgets.QGridLayout, "ShortcutsBtnLayout")
 
@@ -761,6 +810,34 @@ class intoZOI(QtWidgets.QMainWindow):
 
         dress_btn.clicked.connect(_show_dress_area)
         hair_btn.clicked.connect(_show_hair_area)
+
+        # ── Body / Face 탭 전환 ─────────────────────────────────────────
+        def _show_body_area():
+            if self.BodyAreaPage:
+                self.SetsArea.setCurrentWidget(self.BodyAreaPage)
+
+        def _show_face_area():
+            if self.FaceAreaPage:
+                self.SetsArea.setCurrentWidget(self.FaceAreaPage)
+
+        if body_btn and self.BodyAreaPage:
+            try:
+                body_btn.clicked.disconnect()
+            except RuntimeError:
+                pass
+            body_btn.clicked.connect(_show_body_area)
+
+        if face_btn and self.FaceAreaPage:
+            try:
+                face_btn.clicked.disconnect()
+            except RuntimeError:
+                pass
+            face_btn.clicked.connect(_show_face_area)
+
+        # Body 탭은 추후 사용 예정 — 현재는 숨김 처리 (Blender 와 동일)
+        # 다시 보이게 하려면 아래 두 줄을 주석 처리.
+        if body_btn:
+            body_btn.hide()
 
     def apply_stylesheet(self):
         """
@@ -940,14 +1017,22 @@ class intoZOI(QtWidgets.QMainWindow):
 
         # --------------------------------------------------------------
 
-    def prompt_save_and_clear(self):
+    def prompt_save_and_clear(self, allow_keep=True):
         """
         Ask the user how to handle the current Maya scene before importing:
 
           • Save         → save current scene, then clear
           • Don't Save   → clear without saving
-          • Keep Scene   → leave scene as is
+          • Keep Scene   → leave scene as is   (hidden when allow_keep=False)
           • Cancel       → abort the whole operation
+
+        Parameters
+        ----------
+        allow_keep : bool
+            If False, the "Keep Scene" option is hidden.  Face import passes
+            False so that layering a Face on top of an existing Body cannot
+            cause node name collisions (root1 etc.) that would break Face
+            lodGroup detection and material cleanup.
 
         Returns one of: "save_and_clear", "no_save_and_clear", "keep_and_import", "cancel"
         """
@@ -982,7 +1067,8 @@ class intoZOI(QtWidgets.QMainWindow):
         # 3) Add buttons in this exact order
         save_btn = msg.addButton("Save", QtWidgets.QMessageBox.AcceptRole)
         nosave_btn = msg.addButton("Don't Save", QtWidgets.QMessageBox.DestructiveRole)
-        keep_btn = msg.addButton("Keep Scene", QtWidgets.QMessageBox.ActionRole)
+        keep_btn = (msg.addButton("Keep Scene", QtWidgets.QMessageBox.ActionRole)
+                    if allow_keep else None)
         cancel_btn = msg.addButton("Cancel", QtWidgets.QMessageBox.RejectRole)
 
         # 4) Prevent clicking “X” from defaulting to “Keep Scene”
@@ -999,8 +1085,40 @@ class intoZOI(QtWidgets.QMainWindow):
             return "save_and_clear"
         if clicked is nosave_btn:
             return "no_save_and_clear"
-        # keep_btn
-        return "keep_and_import"
+        if keep_btn is not None and clicked is keep_btn:
+            return "keep_and_import"
+        return "cancel"
+
+    def _save_current_scene_via_dialog(self):
+        """
+        현재 씬을 저장한다. 파일명이 없으면(미저장) 저장 경로를 묻는다.
+
+        Returns
+        -------
+        True  : 저장 성공
+        False : 사용자가 저장 다이얼로그를 취소
+        """
+        current_file = cmds.file(query=True, sceneName=True)
+        if current_file:
+            cmds.file(save=True)
+            return True
+
+        fd = QtWidgets.QFileDialog(self)
+        fd.setWindowTitle("Save Maya File")
+        fd.setAcceptMode(QtWidgets.QFileDialog.AcceptSave)
+        fd.setNameFilter("Maya Binary (*.mb);;Maya ASCII (*.ma)")
+        if not fd.exec_():
+            return False
+        save_path = fd.selectedFiles()[0]
+        cmds.file(rename=save_path)
+        if save_path.lower().endswith(".ma"):
+            cmds.file(save=True, type="mayaAscii")
+        else:
+            if not save_path.lower().endswith(".mb"):
+                save_path += ".mb"
+                cmds.file(rename=save_path)
+            cmds.file(save=True, type="mayaBinary")
+        return True
 
     def import_body_fbx(self, body_var_name: str):
         """
@@ -2965,6 +3083,1201 @@ class intoZOI(QtWidgets.QMainWindow):
 
             # # Changed visibility and set Wireframe on Shaded option to ON.
             # print("Changed visibility and set Wireframe on Shaded option to ON.")
+
+    # ════════════════════════════════════════════════════════════════════
+    # ║                          Face Tab                                ║
+    # ════════════════════════════════════════════════════════════════════
+    # Mirrors the Face tab logic implemented in the Blender add-on:
+    #   1) Import Face       — multi-file FBX import + wrapper transform 정리
+    #   2) Attach to Face    — beard/eyebrows/mustache skinCluster 복사 + NeckLine 가중치
+    #   3) Material Cleanup  — LOD4/5/7 JSON 할당 + datablock rename + MLdeleteUnused
+    #   4) Export Asset      — 씬에서 *_FaceMesh_LodGroup 기반 FBX export
+
+    # 성별 마커 빈 그룹 접두사 — Import Face 시 'inZOI_FaceGender_<Gender>'
+    # 형태의 빈 transform 을 만들어 선택한 성별을 기록한다. .ma 에 저장되므로
+    # Maya 를 껐다 켜도 Apply NeckLine 이 성별을 복구할 수 있다. Export 직전에
+    # 삭제되어 결과물(FBX)에는 포함되지 않는다.
+    _FACE_GENDER_MARKER_PREFIX = "inZOI_FaceGender_"
+
+    # ─────────────────── Shared CSS (Face tab dialogs) ─────────────────
+    _FACE_COMMON_CSS = """
+        QDialog               { background-color: #F3F8FD; }
+        QLabel                {
+            font-family:'Pretendard',sans-serif;
+            font-weight:700;
+            font-size:16px;
+            color:#676A7D;
+            padding-top:20px; padding-bottom:20px;
+            qproperty-alignment:'AlignCenter';
+        }
+        QLabel#face_detail_label {
+            font-weight:400;
+            font-size:13px;
+            color:#9DA3B8;
+            padding-top:0px; padding-bottom:6px;
+        }
+        QDialogButtonBox      { qproperty-centerButtons:true; }
+        QDialogButtonBox QPushButton,
+        QPushButton {
+            font-family:'Pretendard',sans-serif;
+            font-weight:500;
+            font-size:16px;
+            height:45px; margin:0 5px; padding:0 20px;
+            color:#676A7D;
+        }
+    """
+
+    # ──────────────── Button connections ────────────────
+    def setup_face_tab_buttons(self):
+        """Wire Face tab buttons defined in intoZOI_ENG.ui."""
+        mapping = {
+            "Face_ImportOutfitBtn":             self.import_face_mesh_fbx,
+            "Face_AttachToFaceBtn":             self.attach_to_face,
+            "Face_MaterialCleanupBtn":          self.clean_face_materials,
+            "Face_ApplyNecklineSkinWeightsBtn": self.apply_neckline_skin_weights,
+            "Face_ExportAssetBtn":              self.export_face_mesh_fbx,
+            "OpenModKitAssetsBtn":              self.open_modkit_assets_folder,
+            "Face_OpenModKitAssetsBtn":         self.open_modkit_assets_folder,
+        }
+        for obj_name, handler in mapping.items():
+            btn = self.tool.findChild(QtWidgets.QPushButton, obj_name)
+            if btn is not None:
+                btn.clicked.connect(handler)
+            else:
+                print(f"[Face] Button '{obj_name}' not found in UI.")
+
+    # ──────────────── Face tab — common helpers ────────────────
+    def _face_show_dialog(self, title_text, detail_text=""):
+        """Unified Face-tab result dialog (matches existing Maya style)."""
+        dlg = QtWidgets.QDialog(self)
+        dlg.setWindowTitle("Face")
+        dlg.setFixedSize(540, 230)
+        dlg.setStyleSheet(self._FACE_COMMON_CSS)
+        layout = QtWidgets.QVBoxLayout(dlg)
+        layout.setContentsMargins(24, 4, 24, 16)
+        layout.setSpacing(8)
+
+        title_lbl = QtWidgets.QLabel(title_text)
+        layout.addWidget(title_lbl)
+
+        if detail_text:
+            detail_lbl = QtWidgets.QLabel(detail_text)
+            detail_lbl.setObjectName("face_detail_label")
+            detail_lbl.setWordWrap(True)
+            layout.addWidget(detail_lbl)
+
+        ok_btn = QtWidgets.QPushButton("OK")
+        ok_btn.clicked.connect(dlg.accept)
+        btn_row = QtWidgets.QHBoxLayout()
+        btn_row.addStretch()
+        btn_row.addWidget(ok_btn)
+        btn_row.addStretch()
+        layout.addLayout(btn_row)
+        dlg.exec_()
+
+    def _face_lodgroup_nodes(self):
+        """Return all '*_FaceMesh_LodGroup' nodes in the scene (lodGroup type)."""
+        return [n for n in (cmds.ls(type='lodGroup', long=True) or [])
+                if n.split('|')[-1].endswith('_FaceMesh_LodGroup')]
+
+    # ─────────────────── 성별 마커(빈 그룹) 헬퍼 ───────────────────────
+    def _face_gender_marker_nodes(self):
+        """씬에서 'inZOI_FaceGender_*' 빈 그룹(transform) 노드 목록을 반환."""
+        out = []
+        for tr in cmds.ls(type='transform', long=True) or []:
+            if tr.split('|')[-1].startswith(self._FACE_GENDER_MARKER_PREFIX):
+                out.append(tr)
+        return out
+
+    def _face_create_gender_marker(self, gender):
+        """
+        선택한 성별을 이름에 담은 빈 그룹을 씬 루트에 생성한다.
+        ('inZOI_FaceGender_Male' / 'inZOI_FaceGender_Female')
+        기존 마커가 있으면 모두 지우고 새로 만든다(멱등).
+        """
+        self._face_delete_gender_marker()
+        name = f"{self._FACE_GENDER_MARKER_PREFIX}{gender}"
+        try:
+            grp = cmds.group(empty=True, world=True, name=name)
+            print(f"[ImportFace] Gender marker created: {grp}")
+        except Exception as exc:
+            print(f"[ImportFace] Gender marker create failed: {exc}")
+
+    def _face_detect_gender_from_marker(self):
+        """마커 그룹 이름에서 성별(Male/Female)을 파싱. 없으면 None."""
+        pat = re.compile(
+            re.escape(self._FACE_GENDER_MARKER_PREFIX) + r'(Male|Female)',
+            re.IGNORECASE,
+        )
+        for tr in self._face_gender_marker_nodes():
+            m = pat.search(tr.split('|')[-1])
+            if m:
+                return m.group(1).capitalize()
+        return None
+
+    def _face_delete_gender_marker(self):
+        """성별 마커 그룹을 모두 삭제한다(없으면 무시)."""
+        nodes = self._face_gender_marker_nodes()
+        if nodes:
+            try:
+                cmds.delete(nodes)
+                print(f"[Face] Gender marker removed: {nodes}")
+            except Exception as exc:
+                print(f"[Face] Gender marker delete failed: {exc}")
+
+    def _face_lod_meshes_in(self, lodgroup_node):
+        """LOD mesh transforms inside the given lodGroup (sorted by LOD index)."""
+        children = cmds.listRelatives(lodgroup_node, children=True,
+                                      type='transform', fullPath=True) or []
+        pat = re.compile(r'_FaceMesh_LOD(\d+)$', re.IGNORECASE)
+        out = []
+        for c in children:
+            short = c.split('|')[-1]
+            m = pat.search(short)
+            if m:
+                out.append((int(m.group(1)), c))
+        out.sort(key=lambda x: x[0])
+        return out  # [(lod_idx, full_path), ...]
+
+    def _face_lod_mesh_map(self, lodgroup_node):
+        """{lod_idx: full_path} for FaceMesh_LOD* inside lodGroup."""
+        return dict(self._face_lod_meshes_in(lodgroup_node))
+
+    def _face_asset_meshes(self):
+        """Beard / Eyebrows / Mustache 메시 (scene 전체에서 키워드 검색)."""
+        keywords = ('beard', 'eyebrows', 'mustache')
+        out = []
+        for tr in cmds.ls(type='transform', long=True) or []:
+            short = tr.split('|')[-1].lower()
+            if not any(k in short for k in keywords):
+                continue
+            # BODY_ONEMESH 하위는 제외 (Body 와 공존하는 경우 안전 가드)
+            if '|BODY_ONEMESH' in tr:
+                continue
+            shapes = cmds.listRelatives(tr, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+            if shapes:
+                out.append(tr)
+        return out
+
+    def _face_main_armature(self, lodgroup_node):
+        """LOD0 메시의 skinCluster 가 참조하는 최상위 root joint 를 추정."""
+        for lod_idx, mesh_tr in self._face_lod_meshes_in(lodgroup_node):
+            if lod_idx != 0:
+                continue
+            shapes = cmds.listRelatives(mesh_tr, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+            for shp in shapes:
+                sc = cmds.ls(cmds.listHistory(shp), type='skinCluster') or []
+                if not sc:
+                    continue
+                infs = cmds.skinCluster(sc[0], q=True, inf=True) or []
+                for j in infs:
+                    full = (cmds.ls(j, long=True) or [j])[0]
+                    parts = full.strip('|').split('|')
+                    if parts:
+                        return '|' + parts[0]
+        # Fallback: scene root 의 root joint 패턴
+        for tr in cmds.ls(assemblies=True, long=True) or []:
+            short = tr.split('|')[-1]
+            if cmds.objectType(tr) == 'joint' and short.lower().startswith('root'):
+                return tr
+        return None
+
+    # ════════════════════════════════════════════════════════════════════
+    # 1) Import Face Mesh FBX
+    # ════════════════════════════════════════════════════════════════════
+    def import_face_mesh_fbx(self):
+        """
+        Imports one or more Face FBX files and cleans the wrapper transform.
+
+        Resulting scene layout (per imported file):
+
+            (scene root)
+            ├── root                         (joint hierarchy)
+            └── *_FaceMesh_LodGroup          (lodGroup node + LOD meshes)
+
+        The outer '*_FaceMesh' transform that wraps root + LodGroup is removed.
+        For accessory meshes (Beard / Eyebrows / Mustache with no LodGroup),
+        the mesh transforms are unparented to the scene root as-is.
+        """
+        # 0) Save Changes prompt — Face 임포트는 Keep Scene 미허용
+        choice = self.prompt_save_and_clear(allow_keep=False)
+        if choice == "cancel":
+            return
+
+        # 0-1) Character type 선택 (Male / Female) — NeckLine JSON 선택용
+        gender = self._face_pick_gender_dialog()
+        if not gender:
+            return
+
+        # 0-2) FBX 파일 선택 (복수 선택 가능)
+        dlg = QtWidgets.QFileDialog(self, "Select Face FBX")
+        user_doc = Path.home() / "Documents" / "inZOI" / "ModKit" / "GameResource"
+        dlg.setDirectory(str(user_doc))
+        dlg.setNameFilter("FBX Files (*.fbx)")
+        dlg.setFileMode(QtWidgets.QFileDialog.ExistingFiles)
+        if not dlg.exec_():
+            return
+        selected_files = dlg.selectedFiles() or []
+        if not selected_files:
+            return
+
+        # 0-3) 씬 처리 — Face 임포트는 항상 새(깨끗한) 씬에서 시작한다.
+        #      (파일 선택까지 끝난 뒤 처리 → 중간 취소 시 기존 씬 보존)
+        #      allow_keep=False 이므로 choice 는 save_and_clear / no_save_and_clear.
+        if choice == "save_and_clear":
+            if not self._save_current_scene_via_dialog():
+                return  # 저장 취소 → 임포트 중단(씬 유지)
+        cmds.file(new=True, force=True)
+        self.loaded_character_types.clear()
+
+        # ── 임포트 루프 ─────────────────────────────────────────────
+        wrapper_pat = re.compile(r'_FaceMesh$', re.IGNORECASE)
+        lodgroup_pat = re.compile(r'_FaceMesh_LodGroup$', re.IGNORECASE)
+
+        for raw_path in selected_files:
+            fbx_path = os.path.abspath(raw_path).replace("\\", "/")
+            if not os.path.exists(fbx_path):
+                print(f"[ImportFace] Skip (not found): {fbx_path}")
+                continue
+
+            before = set(cmds.ls(assemblies=True, long=True) or [])
+            self.import_fbx_file(fbx_path)
+            after = set(cmds.ls(assemblies=True, long=True) or [])
+            new_assemblies = list(after - before)
+
+            for asm in new_assemblies:
+                short = asm.split('|')[-1]
+
+                if wrapper_pat.search(short) and not lodgroup_pat.search(short):
+                    # 최상위 *_FaceMesh 래퍼 transform → 자식을 씬 루트로 빼고 삭제
+                    children = cmds.listRelatives(asm, children=True,
+                                                  type='transform',
+                                                  fullPath=True) or []
+                    children += cmds.listRelatives(asm, children=True,
+                                                   type='joint',
+                                                   fullPath=True) or []
+                    # 중복 제거
+                    seen = set()
+                    unique_children = []
+                    for c in children:
+                        if c not in seen:
+                            seen.add(c)
+                            unique_children.append(c)
+
+                    for ch in unique_children:
+                        try:
+                            cmds.parent(ch, world=True)
+                        except RuntimeError as exc:
+                            print(f"[ImportFace] unparent failed: {ch} ({exc})")
+                    try:
+                        cmds.delete(asm)
+                    except Exception as exc:
+                        print(f"[ImportFace] wrapper delete failed: {exc}")
+                    print(f"[ImportFace] Removed wrapper: {short}")
+
+            self.delete_blendshape_targets()
+
+        # ── 결과 처리 ────────────────────────────────────────────────
+        self.character_type = gender
+        self.loaded_character_types.add(gender)
+
+        # 성별 마커 빈 그룹 생성 — Maya 재시작 후에도 Apply NeckLine 이
+        # 성별을 복구할 수 있도록 .ma 에 함께 저장된다. Export 시 제거됨.
+        self._face_create_gender_marker(gender)
+
+        cmds.select(clear=True)
+
+        self._face_show_dialog(
+            f"Import Face Done — {len(selected_files)} file(s)",
+            f"Character type: {gender}"
+        )
+
+    def _face_pick_gender_dialog(self):
+        """Show Male/Female selection dialog. Returns 'Male' / 'Female' or None."""
+        dlg = QtWidgets.QDialog(self)
+        dlg.setWindowTitle("Import Face — Select Character Type")
+        dlg.setFixedSize(540, 230)
+        dlg.setStyleSheet(self._FACE_COMMON_CSS)
+
+        layout = QtWidgets.QVBoxLayout(dlg)
+        layout.setContentsMargins(24, 0, 24, 24)
+        layout.setSpacing(12)
+
+        layout.addWidget(QtWidgets.QLabel("Select Character Type"))
+
+        btn_row = QtWidgets.QHBoxLayout()
+        btn_row.setSpacing(12)
+
+        result = {"gender": None}
+        for g in ("Male", "Female"):
+            b = QtWidgets.QPushButton(g)
+            def _on_click(_=False, gv=g):
+                result["gender"] = gv
+                dlg.accept()
+            b.clicked.connect(_on_click)
+            btn_row.addWidget(b)
+        layout.addLayout(btn_row)
+
+        if dlg.exec_() != QtWidgets.QDialog.Accepted:
+            return None
+        return result["gender"]
+
+    # ════════════════════════════════════════════════════════════════════
+    # 2) Attach to Face — skinCluster copy + NeckLine weights
+    # ════════════════════════════════════════════════════════════════════
+    def attach_to_face(self):
+        """
+        Bind Beard / Eyebrows / Mustache meshes to the Face rig and copy
+        skin weights from the FaceMesh_LOD0 mesh.  Additionally apply
+        NeckLine vertex-level skin weights from a per-gender JSON file.
+        """
+        lodgroups = self._face_lodgroup_nodes()
+        if not lodgroups:
+            self._face_show_dialog(
+                "Face LodGroup not found.",
+                "Run Import Face first to load the face FBX."
+            )
+            return
+        lodgroup = lodgroups[0]
+
+        lod_map = self._face_lod_mesh_map(lodgroup)
+        source_mesh = lod_map.get(0)
+        if not source_mesh:
+            self._face_show_dialog(
+                "FaceMesh_LOD0 not found.",
+                "The lodGroup has no '_FaceMesh_LOD0' child mesh."
+            )
+            return
+
+        # Source skinCluster
+        src_shapes = cmds.listRelatives(source_mesh, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+        if not src_shapes:
+            self._face_show_dialog("Source mesh shape missing.", source_mesh)
+            return
+        src_sc_list = cmds.ls(cmds.listHistory(src_shapes[0]), type='skinCluster') or []
+        if not src_sc_list:
+            self._face_show_dialog(
+                "Source mesh is not skinned.",
+                f"'{source_mesh.split('|')[-1]}' has no skinCluster."
+            )
+            return
+        src_sc = src_sc_list[0]
+        src_joints = cmds.skinCluster(src_sc, q=True, inf=True) or []
+
+        # NOTE: NeckLine 가중치 적용은 별도 버튼("Apply NeckLine Skin Weights"
+        # → apply_neckline_skin_weights)으로 분리되었다. 의도된 작업 순서는:
+        #   Attach to Face → Material Cleanup → Apply NeckLine Skin Weights
+        # NeckLine 은 얼굴/바디 접합부만 다루므로 Beard/Eyebrows/Mustache 부착
+        # 단계와 무관하며 마지막에 실행해도 된다.
+
+        # ── STEP B) Beard / Eyebrows / Mustache 바인드 ─────────────
+        targets = [m for m in self._face_asset_meshes() if m != source_mesh]
+        processed = []
+        failed = []
+
+        for tgt in targets:
+            try:
+                # Existing skinCluster 가 있으면 unbind
+                tgt_shapes = cmds.listRelatives(tgt, shapes=True, type='mesh',
+                                                noIntermediate=True, fullPath=True) or []
+                if not tgt_shapes:
+                    failed.append((tgt.split('|')[-1], "no mesh shape"))
+                    continue
+
+                old_sc = cmds.ls(cmds.listHistory(tgt_shapes[0]),
+                                 type='skinCluster') or []
+                for oc in old_sc:
+                    try:
+                        cmds.skinCluster(oc, e=True, unbind=True)
+                    except Exception:
+                        pass
+
+                # 새 skinCluster 생성 + copySkinWeights
+                new_sc = cmds.skinCluster(
+                    src_joints, tgt,
+                    toSelectedBones=True,
+                    bindMethod=0, skinMethod=0, normalizeWeights=1,
+                    maximumInfluences=cmds.skinCluster(src_sc, q=True,
+                                                       maximumInfluences=True) or 4,
+                    dropoffRate=4.5,
+                    obeyMaxInfluences=False
+                )[0]
+                cmds.copySkinWeights(
+                    sourceSkin=src_sc, destinationSkin=new_sc,
+                    noMirror=True,
+                    surfaceAssociation="closestPoint",
+                    influenceAssociation="oneToOne",
+                    normalize=True
+                )
+                processed.append(tgt.split('|')[-1])
+                print(f"[AttachToFace] Bound — {tgt.split('|')[-1]}")
+            except Exception as exc:
+                failed.append((tgt.split('|')[-1], str(exc)))
+                print(f"[AttachToFace] FAIL — {tgt.split('|')[-1]}: {exc}")
+
+        # ── 결과 다이얼로그 ─────────────────────────────────────────
+        title = f"Done — {len(processed)} mesh(es) bound"
+        if failed:
+            title += f", {len(failed)} failed"
+
+        detail_lines = []
+        if processed:
+            detail_lines.append("Bound: " + ", ".join(processed))
+        if failed:
+            detail_lines.append("Failed: "
+                                + ", ".join(f"{n} ({e})" for n, e in failed))
+        if not detail_lines:
+            detail_lines.append("Nothing processed.")
+        self._face_show_dialog(title, "\n".join(detail_lines))
+
+        cmds.select(clear=True)
+
+    # ════════════════════════════════════════════════════════════════════
+    # 2-A) Apply NeckLine Skin Weights — Face LOD 목/바디 접합부 가중치
+    # ════════════════════════════════════════════════════════════════════
+    def apply_neckline_skin_weights(self):
+        """
+        Face LOD 메시(LOD0/2/4/5/7)의 목·바디 접합부에 NeckLine JSON 스킨
+        가중치를 적용한다. (기존 attach_to_face 의 STEP A 를 별도 버튼으로 분리)
+
+        작업 순서: Attach to Face → Material Cleanup → (이 버튼)
+        실제 가중치 적용은 _face_apply_neckline_weights() 가 담당한다.
+        """
+        lodgroups = self._face_lodgroup_nodes()
+        if not lodgroups:
+            self._face_show_dialog(
+                "Face LodGroup not found.",
+                "Run Import Face first to load the face FBX."
+            )
+            return
+        lodgroup = lodgroups[0]
+        lod_map = self._face_lod_mesh_map(lodgroup)
+        if not lod_map:
+            self._face_show_dialog(
+                "Face LOD meshes not found.",
+                "The lodGroup has no '_FaceMesh_LOD#' child meshes."
+            )
+            return
+
+        # 성별 확인 — 1순위: 메모리(self.character_type). 2순위(폴백): 메모리가
+        # 비어 있으면(예: Maya 를 껐다 켠 뒤) Import Face 가 만든 성별 마커
+        # 그룹 이름에서 성별을 복구한다(.ma 에 저장되어 재시작 후에도 유지).
+        gender = getattr(self, 'character_type', None)
+        if gender not in ('Male', 'Female'):
+            recovered = self._face_detect_gender_from_marker()
+            if recovered:
+                gender = recovered
+                self.character_type = gender
+                print(f"[NeckLineWeights] Gender recovered from marker -> {gender}")
+
+        neckline_path = None
+        if gender == 'Male':
+            neckline_path = MaleNeckLineWeights
+        elif gender == 'Female':
+            neckline_path = FemaleNeckLineWeights
+
+        if not neckline_path or not os.path.exists(neckline_path):
+            self._face_show_dialog(
+                "NeckLine JSON not available.",
+                f"character_type='{gender}'. Run Import Face (Male / Female) "
+                "first, and verify the NeckLineData JSON exists."
+            )
+            return
+
+        try:
+            applied = self._face_apply_neckline_weights(neckline_path, lod_map)
+            print(f"[NeckLineWeights] Done — gender={gender}, "
+                  f"{applied} vertex weight set(s) applied.")
+        except Exception as exc:
+            print(f"[NeckLineWeights] FAILED: {exc}")
+            self._face_show_dialog("NeckLine Skin Weights Failed.", str(exc))
+            return
+
+        if applied == 0:
+            self._face_show_dialog(
+                "No NeckLine weights applied.",
+                f"No matching LOD meshes or JSON data found (gender={gender}).\n"
+                "Check the NeckLineData JSON and Face LOD meshes."
+            )
+            return
+
+        self._face_show_dialog(
+            "NeckLine Skin Weights Done.",
+            f"Gender: {gender}\nVertices weighted: {applied}"
+        )
+
+    # ════════════════════════════════════════════════════════════════════
+    # Open ModKit Assets — 스크립트 루트 내 ModKitAssets 폴더 열기
+    # ════════════════════════════════════════════════════════════════════
+    def open_modkit_assets_folder(self):
+        """
+        스크립트 설치 폴더(inZOI_ModKit_intoZOI) 안의 'ModKitAssets' 폴더를
+        OS 파일 탐색기로 연다.
+
+        경로는 Dir 패키지의 ModKitAssetsDir(= 스크립트 루트 + \\ModKitAssets)을
+        사용하므로 사용자가 스크립트를 어디에 설치하든 항상 올바른 위치를 가리킨다.
+        폴더가 없으면 생성한 뒤 연다. Windows / macOS / Linux 모두 대응.
+        """
+        folder = ModKitAssetsDir
+        try:
+            if not os.path.isdir(folder):
+                os.makedirs(folder, exist_ok=True)
+                print(f"[OpenModKitAssets] Created missing folder: {folder}")
+
+            if sys.platform.startswith('win'):
+                os.startfile(folder)
+            elif sys.platform == 'darwin':
+                import subprocess
+                subprocess.Popen(['open', folder])
+            else:
+                import subprocess
+                subprocess.Popen(['xdg-open', folder])
+            print(f"[OpenModKitAssets] Opened: {folder}")
+        except Exception as exc:
+            print(f"[OpenModKitAssets] FAILED to open '{folder}': {exc}")
+
+    # ─────────────── NeckLine: 누락 조인트 생성 / influence 추가 ───────────
+    def _face_create_joints_from_jointdata(self, joint_data):
+        """
+        jointData(dict)로 대상 스켈레톤에 없는 조인트를 생성한다.
+
+        • dict 순서를 신뢰(부모 → 자식 순으로 기록되어 있음).
+        • 이미 존재하면 건너뜀(멱등).
+        • 배치는 worldMatrix(16, Maya row-major) 가 있으면 그것으로 정확히
+          맞춘다 → local rotate/jointOrient 의 deg/rad 모호성을 피한다.
+          worldMatrix 가 없으면 local TRS(Maya 속성 단위=degrees)로 폴백.
+        • 부모가 씬에 없으면 해당 조인트는 건너뛴다.
+        """
+        created = []
+        for jname, jd in joint_data.items():
+            if cmds.objExists(jname):
+                continue
+            parent = jd.get('parent')
+            if parent and not cmds.objExists(parent):
+                print(f"[NeckLine] parent '{parent}' for joint '{jname}' "
+                      f"missing — skip joint.")
+                continue
+
+            if parent:
+                cmds.select(parent, replace=True)
+            else:
+                cmds.select(clear=True)
+            j = cmds.joint(name=jname)
+
+            wm = jd.get('worldMatrix')
+            if isinstance(wm, list) and len(wm) == 16:
+                try:
+                    cmds.xform(j, worldSpace=True, matrix=wm)
+                except Exception as exc:
+                    print(f"[NeckLine] xform world failed for '{jname}': {exc}")
+            else:
+                try:
+                    if 'rotateOrder' in jd:
+                        cmds.setAttr(f"{j}.rotateOrder", int(jd['rotateOrder']))
+                    if 'jointOrient' in jd:
+                        cmds.setAttr(f"{j}.jointOrient", *jd['jointOrient'])
+                    if 'translate' in jd:
+                        cmds.setAttr(f"{j}.translate", *jd['translate'])
+                    if 'rotate' in jd:
+                        cmds.setAttr(f"{j}.rotate", *jd['rotate'])
+                    if 'scale' in jd:
+                        cmds.setAttr(f"{j}.scale", *jd['scale'])
+                except Exception as exc:
+                    print(f"[NeckLine] local TRS set failed for '{jname}': {exc}")
+
+            if 'radius' in jd:
+                try:
+                    cmds.setAttr(f"{j}.radius", jd['radius'])
+                except Exception:
+                    pass
+            created.append(jname)
+
+        cmds.select(clear=True)
+        if created:
+            print(f"[NeckLine] Created joints: {created}")
+        return created
+
+    def _face_add_influences(self, skincluster, joints):
+        """skinCluster 에 조인트들을 influence(weight 0)로 추가(이미 있으면 스킵)."""
+        cur = cmds.skinCluster(skincluster, q=True, inf=True) or []
+        cur_short = {c.split('|')[-1].split(':')[-1] for c in cur}
+        for j in joints:
+            if not cmds.objExists(j):
+                continue
+            if j.split('|')[-1].split(':')[-1] in cur_short:
+                continue
+            try:
+                cmds.skinCluster(skincluster, edit=True,
+                                 addInfluence=j, weight=0.0)
+                print(f"[NeckLine] addInfluence {j} -> {skincluster}")
+            except Exception as exc:
+                print(f"[NeckLine] addInfluence {j} failed: {exc}")
+
+    # JSON LOD → Scene LOD index mapping
+    # (mirrors Blender add-on: NeckLine JSON covers only LOD0/2/4/5/7 of the
+    #  MetaHuman face mesh; other LODs are intentionally left untouched.)
+    _FACE_NECKLINE_LOD_MAP = {0: 0, 1: 2, 2: 4, 3: 5, 4: 7}
+
+    def _face_apply_neckline_weights(self, json_path, lod_map):
+        """
+        Apply per-vertex NeckLine skin weights from JSON.
+
+        JSON schema example:
+            {
+              "LOD0_set": {
+                "SKM_male_FaceMesh_LOD0.vtx[6]": {
+                  "mesh": "SKM_male_FaceMesh_LOD0",
+                  "weights": { "spine_04": 0.64, ... }
+                },
+                ...
+              },
+              "LOD1_set": { ... },
+              ...
+            }
+
+        JSON-LOD ↔ Scene-LOD mapping  (see _FACE_NECKLINE_LOD_MAP)
+            JSON LOD0 → Scene LOD0
+            JSON LOD1 → Scene LOD2
+            JSON LOD2 → Scene LOD4
+            JSON LOD3 → Scene LOD5
+            JSON LOD4 → Scene LOD7
+        Other scene LODs (1/3/6) are intentionally left untouched.
+
+        Behavior per vertex
+        -------------------
+        • Full overwrite — every joint NOT listed in the JSON entry gets its
+          weight zeroed (zeroRemainingInfluences=True), then the JSON weights
+          are written and normalized.
+        • Namespace-safe — JSON joint names ('spine_04') are matched against
+          the skinCluster influence's short name.  If the actual influence
+          path is 'face:spine_04' (namespaced) the long path is passed to
+          skinPercent so the rebind still succeeds.
+
+        Returns total vertex weight count applied.
+        """
+        import json as _json
+        with open(json_path, 'r', encoding='utf-8') as f:
+            data = _json.load(f)
+
+        # ── 포맷 분기 ────────────────────────────────────────────────────
+        # 신 포맷(female): { 'referenceJointData':..., 'jointData':...,
+        #                    'skinWeights': { 'LOD#_set': {...} } }
+        # 구 포맷(male)  : { 'LOD#_set': {...}, ... }  ← 최상위가 곧 세트
+        if isinstance(data, dict) and 'skinWeights' in data:
+            weight_sets = data.get('skinWeights') or {}
+            joint_data = data.get('jointData') or {}
+        else:
+            weight_sets = data if isinstance(data, dict) else {}
+            joint_data = {}
+
+        # jointData 가 있으면 대상 메시에 없는 조인트를 먼저 생성한다(멱등).
+        if joint_data:
+            self._face_create_joints_from_jointdata(joint_data)
+
+        applied = 0
+        for set_key, entries in (weight_sets.items() if isinstance(weight_sets, dict) else []):
+            mset = re.match(r'LOD(\d+)_set$', set_key)
+            if not mset:
+                continue
+            json_lod = int(mset.group(1))
+            scene_lod = self._FACE_NECKLINE_LOD_MAP.get(json_lod)
+            if scene_lod is None:
+                print(f"[NeckLine] JSON LOD{json_lod} has no scene mapping — skip set.")
+                continue
+
+            scene_mesh = lod_map.get(scene_lod)
+            if not scene_mesh:
+                print(f"[NeckLine] Scene LOD{scene_lod} mesh missing — skip set.")
+                continue
+
+            shapes = cmds.listRelatives(scene_mesh, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+            if not shapes:
+                continue
+            sc_list = cmds.ls(cmds.listHistory(shapes[0]),
+                              type='skinCluster') or []
+            if not sc_list:
+                continue
+            sc = sc_list[0]
+
+            # 이 세트의 가중치가 참조하는 "모든" 조인트 중, 대상 메시
+            # skinCluster 에 아직 바인드되지 않은 것을 influence(weight 0)로
+            # 먼저 추가한다 → 아래 skinPercent 에서 할당 가능.
+            #   • _face_add_influences 가 "씬에 존재 & 미바인드" 만 추가하므로
+            #     씬에 아예 없는 본(이 스켈레톤에 없는 본)은 자동 스킵된다.
+            #   • jointData 의 새 조인트뿐 아니라 clavicle/upperarm 헬퍼 등
+            #     기존 바디 본이 페이스 skinCluster 에 바인드 안 돼 있던 경우도
+            #     여기서 추가되어 가중치가 누락(skip)되지 않는다.
+            referenced_bones = set()
+            for info in (entries.values() if isinstance(entries, dict) else []):
+                if isinstance(info, dict):
+                    referenced_bones.update((info.get('weights') or {}).keys())
+            if referenced_bones:
+                self._face_add_influences(sc, sorted(referenced_bones))
+
+            # Namespace-safe joint map  ─  short name → actual influence path
+            inf_full = cmds.skinCluster(sc, q=True, inf=True) or []
+            inf_map = {}
+            for full in inf_full:
+                short = full.split('|')[-1].split(':')[-1]
+                inf_map.setdefault(short, full)
+
+            scene_short = scene_mesh.split('|')[-1]
+            poly_verts = cmds.polyEvaluate(scene_mesh, vertex=True) or 0
+            bones_skipped = set()
+            verts_done = 0
+
+            for vtx_key, info in (entries.items() if isinstance(entries, dict) else []):
+                vm = re.match(r'^.+\.vtx\[(\d+)\]$', vtx_key)
+                if not vm:
+                    continue
+                vidx = int(vm.group(1))
+                if vidx >= poly_verts:
+                    print(f"[NeckLine] {scene_short}: vtx[{vidx}] out of range "
+                          f"({poly_verts}) — skip.")
+                    continue
+
+                target_vtx = f"{scene_short}.vtx[{vidx}]"
+                weights = info.get('weights', {}) if isinstance(info, dict) else {}
+
+                tv_pairs = []
+                for bn, w in weights.items():
+                    actual = inf_map.get(bn)
+                    if actual is None:
+                        bones_skipped.add(bn)
+                        continue
+                    tv_pairs.append((actual, float(w)))
+                if not tv_pairs:
+                    continue
+                try:
+                    cmds.skinPercent(sc, target_vtx,
+                                     zeroRemainingInfluences=True,
+                                     transformValue=tv_pairs,
+                                     normalize=True)
+                    applied += 1
+                    verts_done += 1
+                except Exception as exc:
+                    print(f"[NeckLine] skinPercent failed on {target_vtx}: {exc}")
+
+            skipped_msg = (f" | skipped bones (not on skin): {sorted(bones_skipped)}"
+                           if bones_skipped else "")
+            print(f"[NeckLine] {scene_short} "
+                  f"(JSON LOD{json_lod} → Scene LOD{scene_lod}): "
+                  f"{verts_done}/{len(entries) if isinstance(entries, dict) else 0} "
+                  f"verts applied{skipped_msg}")
+
+        return applied
+
+    # ════════════════════════════════════════════════════════════════════
+    # 3) Material Cleanup
+    # ════════════════════════════════════════════════════════════════════
+    # FaceMesh LOD 머티리얼의 shadingEngine 이름과 material datablock 이름을
+    # MetaHuman 슬롯 명명에 맞춰 정리하고, LOD4/5/7 의 polygon-material 할당을
+    # 사용자 제공 JSON 으로 재구성한다.
+    _FACE_META_MATERIAL_MAP = {
+        'MI_Face_Skin_Baked_LOD0':    'head_shader_shader',
+        'MI_Teeth_Baked':             'teeth_shader_shader',
+        'MI_EyeL_Baked':              'eyeLeft_shader_shader',
+        'MI_EyeR_Baked':              'eyeRight_shader_shader',
+        'MI_Face_EyeShell':           'eyeshell_shader_shader',
+        'MI_Face_Eyelashes':          'eyelashes_shader_shader',
+        'MI_Face_LacrimalFluid':      'eyeEdge_shader_shader',
+        'MI_Face_Skin_Baked_LOD1':    'head_LOD1_shader_shader',
+        'MI_Face_EyelashesHiLODs':    'eyelashes_HiLOD_shader_shader',
+        'MI_Face_Skin_Baked_LOD2':    'head_LOD2_shader_shader',
+        'MI_Face_Skin_Baked_LOD3':    'head_LOD3_shader_shader',
+        'MI_Face_Skin_Baked_LOD4':    'head_LOD4_shader_shader',
+        'MI_Face_Skin_Baked_LOD5to7': 'head_LOD57_shader_shader',
+    }
+    _FACE_M_HIDE_ORDERED = ['saliva_shader_shader', 'cartilage_shader_shader']
+
+    def clean_face_materials(self):
+        """
+        Cleanup Face materials.  Order:
+          STEP 0-A : LOD4/5/7 polygon-face material 재할당 (JSON)
+          PHASE A  : FaceMesh LOD 머티리얼 datablock rename → MetaHuman 슬롯명
+          PHASE B  : Beard/Eyebrows/Mustache 머티리얼 단일 슬롯 통합
+          STEP Z   : MLdeleteUnused
+        """
+        lodgroups = self._face_lodgroup_nodes()
+        if not lodgroups:
+            self._face_show_dialog(
+                "Face LodGroup not found.",
+                "Run Import Face first to load the face FBX."
+            )
+            return
+        lodgroup = lodgroups[0]
+        lod_meshes = self._face_lod_mesh_map(lodgroup)
+
+        # ── STEP 0-A) LOD4/5/7 JSON 머티리얼 할당 ────────────────────
+        target_lod_nums = {4, 5, 7}
+        if os.path.exists(FaceMaterialAssignLOD457):
+            try:
+                self._face_apply_lod457_materials(
+                    FaceMaterialAssignLOD457, lod_meshes, target_lod_nums
+                )
+            except Exception as exc:
+                print(f"[MaterialCleanup] LOD457 JSON apply failed: {exc}")
+        else:
+            print(f"[MaterialCleanup] JSON not found, skip LOD457: "
+                  f"{FaceMaterialAssignLOD457}")
+
+        # ── PHASE A) FaceMesh LOD 머티리얼 datablock rename ─────────
+        renamed, m_hide_split, skipped, unmapped = \
+            self._face_rename_lod_materials(lod_meshes)
+
+        # ── PHASE B) Beard / Eyebrows / Mustache 머티리얼 통합 ─────
+        asset_meshes = self._face_asset_meshes()
+        assets_done = self._face_consolidate_asset_materials(asset_meshes)
+
+        # ── STEP Z) MLdeleteUnused ──────────────────────────────────
+        try:
+            mel.eval('MLdeleteUnused')
+            print("[MaterialCleanup] MLdeleteUnused executed.")
+        except Exception as exc:
+            print(f"[MaterialCleanup] MLdeleteUnused failed: {exc}")
+
+        face_count  = len(lod_meshes)
+        asset_count = len(asset_meshes)
+        detail = []
+        if face_count:
+            detail.append(f"Face LOD meshes: {face_count}")
+        if asset_count:
+            detail.append(f"Asset meshes (beard/eyebrows/mustache): {asset_count}")
+        if not detail:
+            detail.append("No meshes found.")
+        self._face_show_dialog("Material Cleanup Done.", "\n".join(detail))
+
+        cmds.select(clear=True)
+
+    def _face_apply_lod457_materials(self, json_path, lod_meshes, target_lod_nums):
+        """JSON 의 LOD4/5/7 face-material 할당을 cmds.sets 로 적용."""
+        import json as _json
+        with open(json_path, 'r', encoding='utf-8') as f:
+            data = _json.load(f)
+
+        for lod_key, groups in (data.get('lods', {}) or {}).items():
+            m = re.search(r'LOD(\d+)$', lod_key)
+            if not m:
+                continue
+            lod_idx = int(m.group(1))
+            if lod_idx not in target_lod_nums:
+                continue
+            mesh = lod_meshes.get(lod_idx)
+            if not mesh:
+                print(f"[MaterialCleanup] LOD{lod_idx} mesh missing — skip JSON apply.")
+                continue
+
+            shapes = cmds.listRelatives(mesh, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+            if not shapes:
+                continue
+            poly_count = cmds.polyEvaluate(mesh, face=True) or 0
+
+            # 1) 모든 face 를 일단 initialShadingGroup 으로 리셋
+            if poly_count > 0:
+                try:
+                    cmds.sets(f"{mesh}.f[0:{poly_count - 1}]",
+                              e=True, forceElement='initialShadingGroup')
+                except Exception:
+                    pass
+
+            # 2) JSON 의 각 그룹별로 SG 확보 + face 할당
+            for grp in (groups or []):
+                mat_name = grp.get('material')
+                if not mat_name:
+                    continue
+                sg = self._face_ensure_shading_engine(mat_name)
+                face_list = [f"{mesh}.f[{fi}]"
+                             for fi in (grp.get('faces') or [])
+                             if isinstance(fi, int) and fi < poly_count]
+                if face_list:
+                    try:
+                        cmds.sets(face_list, e=True, forceElement=sg)
+                    except Exception as exc:
+                        print(f"[MaterialCleanup] face assign failed "
+                              f"({mat_name} → {sg}): {exc}")
+            print(f"[MaterialCleanup] LOD{lod_idx} ({mesh.split('|')[-1]}): "
+                  f"{poly_count} polygons reassigned.")
+
+    def _face_ensure_shading_engine(self, mat_name):
+        """material 이름에 해당하는 shadingEngine 을 반환 (없으면 생성)."""
+        # 1) material 노드 확보
+        if not cmds.objExists(mat_name):
+            try:
+                cmds.shadingNode('lambert', asShader=True, name=mat_name)
+            except Exception:
+                pass
+        # 2) material → shadingEngine 추적
+        sgs = []
+        if cmds.objExists(mat_name):
+            sgs = cmds.listConnections(f"{mat_name}.outColor",
+                                       type='shadingEngine') or []
+        if sgs:
+            return sgs[0]
+        # 3) 없으면 새 SG 생성
+        sg_name = f"{mat_name}SG"
+        if not cmds.objExists(sg_name):
+            sg_name = cmds.sets(name=sg_name, renderable=True,
+                                noSurfaceShader=True, empty=True)
+        try:
+            cmds.connectAttr(f"{mat_name}.outColor",
+                             f"{sg_name}.surfaceShader", force=True)
+        except Exception:
+            pass
+        return sg_name
+
+    def _face_rename_lod_materials(self, lod_meshes):
+        """
+        FaceMesh LOD 메시들의 shadingEngine 에 연결된 surfaceShader (material)
+        노드 이름을 MetaHuman 표준명으로 변경한다.
+        Returns: (renamed, m_hide_split, skipped, unmapped) — 로그용 목록.
+        """
+        _suffix_re = re.compile(r'\d+$')   # trailing digits (e.g. M_Hide_8 → M_Hide)
+        _m_hide_re = re.compile(r'^M_Hide', re.IGNORECASE)
+
+        renamed = []
+        m_hide_split = []
+        skipped = []
+        unmapped = []
+        seen_material_ids = set()
+        seen_unmapped = set()
+
+        def _materials_of(mesh):
+            shapes = cmds.listRelatives(mesh, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+            sgs = []
+            for shp in shapes:
+                sgs.extend(cmds.listConnections(shp, type='shadingEngine') or [])
+            mats = []
+            for sg in dict.fromkeys(sgs):  # dedupe, preserve order
+                conn = cmds.listConnections(f"{sg}.surfaceShader",
+                                            source=True, destination=False) or []
+                if conn:
+                    mats.append(conn[0])
+            return mats
+
+        # Pass 1 — 1:1 매핑된 material 노드 rename
+        for lod_idx, mesh in sorted(lod_meshes.items()):
+            for mat in _materials_of(mesh):
+                if mat in seen_material_ids:
+                    continue
+                seen_material_ids.add(mat)
+                # strip trailing numeric (e.g. "M_Hide_8" → "M_Hide")
+                base = re.sub(r'_\d+$', '', mat)
+                if _m_hide_re.match(base):
+                    continue  # Pass 2 에서 처리
+                if base not in self._FACE_META_MATERIAL_MAP:
+                    continue
+                new_name = self._FACE_META_MATERIAL_MAP[base]
+                if mat == new_name:
+                    continue
+                if cmds.objExists(new_name):
+                    skipped.append(f"{mat}→{new_name}")
+                    continue
+                try:
+                    cmds.rename(mat, new_name)
+                    renamed.append(f"{mat}→{new_name}")
+                    print(f"[MaterialCleanup] Renamed: {mat} → {new_name}")
+                except Exception as exc:
+                    print(f"[MaterialCleanup] Rename failed ({mat}): {exc}")
+
+        # Pass 2 — M_Hide 계열을 메시 내 등장 순서대로 saliva / cartilage 로 분리
+        for lod_idx, mesh in sorted(lod_meshes.items()):
+            shapes = cmds.listRelatives(mesh, shapes=True, type='mesh',
+                                        noIntermediate=True, fullPath=True) or []
+            if not shapes:
+                continue
+            shp = shapes[0]
+            sgs = cmds.listConnections(shp, type='shadingEngine') or []
+            sgs = list(dict.fromkeys(sgs))  # preserve order + dedupe
+            m_hide_count = 0
+            for sg in sgs:
+                mat_conn = cmds.listConnections(f"{sg}.surfaceShader",
+                                                source=True, destination=False) or []
+                if not mat_conn:
+                    continue
+                mat = mat_conn[0]
+                base = re.sub(r'_\d+$', '', mat)
+                if not _m_hide_re.match(base):
+                    continue
+                if m_hide_count >= len(self._FACE_M_HIDE_ORDERED):
+                    m_hide_count += 1
+                    continue
+                target = self._FACE_M_HIDE_ORDERED[m_hide_count]
+                m_hide_count += 1
+
+                if mat == target:
+                    continue
+
+                if cmds.objExists(target):
+                    # 이미 분리되어 있으면 SG 의 surfaceShader 만 그쪽으로 교체
+                    try:
+                        cmds.connectAttr(f"{target}.outColor",
+                                         f"{sg}.surfaceShader", force=True)
+                        m_hide_split.append(f"{mesh.split('|')[-1]}→{target}")
+                        print(f"[MaterialCleanup] Hooked SG → {target} on "
+                              f"{mesh.split('|')[-1]}")
+                    except Exception as exc:
+                        print(f"[MaterialCleanup] M_Hide hook failed: {exc}")
+                    continue
+
+                # duplicate material 후 rename → SG 의 surfaceShader 갈아끼움
+                try:
+                    new_mat = cmds.duplicate(mat, name=target,
+                                             inputConnections=True,
+                                             upstreamNodes=True)[0]
+                    cmds.connectAttr(f"{new_mat}.outColor",
+                                     f"{sg}.surfaceShader", force=True)
+                    m_hide_split.append(f"{mesh.split('|')[-1]}→{target}")
+                    print(f"[MaterialCleanup] M_Hide split → {target} on "
+                          f"{mesh.split('|')[-1]}")
+                except Exception as exc:
+                    print(f"[MaterialCleanup] M_Hide split failed: {exc}")
+
+        # Unmapped 목록 (정보용)
+        mapped_targets = set(self._FACE_META_MATERIAL_MAP.values()) | \
+                         set(self._FACE_M_HIDE_ORDERED)
+        for lod_idx, mesh in sorted(lod_meshes.items()):
+            for mat in _materials_of(mesh):
+                base = re.sub(r'_\d+$', '', mat)
+                if base in self._FACE_META_MATERIAL_MAP:
+                    continue
+                if _m_hide_re.match(base):
+                    continue
+                if mat in mapped_targets:
+                    continue
+                if mat in seen_unmapped:
+                    continue
+                seen_unmapped.add(mat)
+                unmapped.append(mat)
+        return renamed, m_hide_split, skipped, unmapped
+
+    def _face_consolidate_asset_materials(self, asset_meshes):
+        """
+        Beard/Eyebrows/Mustache 메시의 머티리얼 슬롯을 단일 SG 로 통합.
+        새 material 이름: 메시 이름의 첫 3개 underscore 토큰 (예:
+        'Beard_M_MuttonChops_CardMesh_Group0_LOD0' → 'Beard_M_MuttonChops').
+        """
+        done = []
+        for tgt in asset_meshes:
+            short = tgt.split('|')[-1]
+            tokens = short.split('_')
+            mat_name = '_'.join(tokens[:3]) if len(tokens) >= 3 else short
+            try:
+                sg = self._face_ensure_shading_engine(mat_name)
+
+                shapes = cmds.listRelatives(tgt, shapes=True, type='mesh',
+                                            noIntermediate=True, fullPath=True) or []
+                if not shapes:
+                    continue
+                poly_count = cmds.polyEvaluate(tgt, face=True) or 0
+                if poly_count > 0:
+                    cmds.sets(f"{tgt}.f[0:{poly_count - 1}]",
+                              e=True, forceElement=sg)
+                done.append(f"{short}→{mat_name}")
+                print(f"[MaterialCleanup] Asset — {short} → {mat_name}")
+            except Exception as exc:
+                print(f"[MaterialCleanup] Asset consolidate failed ({short}): {exc}")
+        return done
+
+    # ════════════════════════════════════════════════════════════════════
+    # 4) Export Face Mesh FBX
+    # ════════════════════════════════════════════════════════════════════
+    def export_face_mesh_fbx(self):
+        """
+        Export the Face asset to an FBX file using inZOI_Export_FBX preset.
+
+        Default filename is derived from the first '*_FaceMesh_LodGroup' node:
+            'SKM_0527gg_FaceMesh_LodGroup' → 'SKM_0527gg_FaceMesh.fbx'
+        """
+        lodgroups = self._face_lodgroup_nodes()
+        if not lodgroups:
+            self._face_show_dialog(
+                "Face LodGroup not found.",
+                "Run Import Face first to load the face FBX."
+            )
+            return
+        lodgroup = lodgroups[0]
+        lodgroup_short = lodgroup.split('|')[-1]
+        default_base = re.sub(r'_LodGroup$', '', lodgroup_short,
+                              flags=re.IGNORECASE)
+        # 기본 제안 파일명: '_FaceMesh' 앞에 'New' 를 끼워 넣는다.
+        #   SKM_0527gg_FaceMesh → SKM_0527gg_New_FaceMesh
+        # ('_FaceMesh' 가 없으면 그대로 사용)
+        default_base = re.sub(r'_FaceMesh', '_New_FaceMesh', default_base,
+                              count=1, flags=re.IGNORECASE)
+        default_name = default_base + ".fbx"
+
+        # 파일 저장 다이얼로그
+        fd = QtWidgets.QFileDialog(self, "Export Face FBX")
+        user_doc = Path.home() / "Documents" / "inZOI" / "ModKit" / "GameResource"
+        fd.setDirectory(str(user_doc))
+        fd.setAcceptMode(QtWidgets.QFileDialog.AcceptSave)
+        fd.setNameFilter("FBX Files (*.fbx)")
+        fd.selectFile(default_name)
+        if not fd.exec_():
+            return
+        out_path = fd.selectedFiles()[0]
+        if not out_path.lower().endswith('.fbx'):
+            out_path += '.fbx'
+        out_path = os.path.normpath(out_path)
+
+        # 성별 마커 그룹은 export 결과물에 포함하지 않는다 → 삭제 후 export.
+        self._face_delete_gender_marker()
+
+        # Export 대상 수집: lodGroup + root joint + 액세서리 메시
+        export_targets = [lodgroup]
+
+        # root joint (씬 루트 직속 joint 중 'root' 이름 우선)
+        root_jnt = None
+        for tr in cmds.ls(assemblies=True, long=True) or []:
+            if cmds.objectType(tr) == 'joint' and tr.split('|')[-1].lower() == 'root':
+                root_jnt = tr
+                break
+        if root_jnt:
+            export_targets.append(root_jnt)
+        else:
+            # fallback: skinCluster 기반 root joint 탐지
+            inferred = self._face_main_armature(lodgroup)
+            if inferred:
+                export_targets.append(inferred)
+
+        # 액세서리 메시 추가
+        acc_meshes = self._face_asset_meshes()
+        export_targets.extend(acc_meshes)
+
+        # 머티리얼 슬롯 순서 정돈 — 액세서리를 맨 뒤로.
+        #   Maya FBX 익스포터는 노드를 'DAG(아웃라이너) 순서'대로 처리하며
+        #   머티리얼 글로벌 슬롯을 부여한다. 액세서리(Beard/Eyebrows/Mustache)가
+        #   씬 루트에서 *_FaceMesh_LodGroup 보다 앞 순서에 있으면 액세서리
+        #   머티리얼이 얼굴(head_shader...)보다 먼저(0~) 와 버린다.
+        #   → export 전에 액세서리 노드를 형제들 중 맨 뒤로 reorder 해서
+        #     LodGroup(얼굴) 이 먼저 처리되도록 한다. (DAG 형제 순서만 바꿈 →
+        #     데이터/트랜스폼 영향 없음)
+        for acc in acc_meshes:
+            try:
+                cmds.reorder(acc, back=True)
+            except Exception as exc:
+                print(f"[ExportFace] reorder(back) failed: {acc} ({exc})")
+
+        try:
+            self.export_fbx(out_path, export_targets)
+        except Exception as exc:
+            self._face_show_dialog(
+                "Export failed.",
+                f"{out_path}\n{exc}"
+            )
+            return
+
+        self._face_show_dialog(
+            "Export Asset Done.",
+            f"{out_path}"
+        )
+        cmds.select(clear=True)
 
     # End of intoZOI class methods.
 
