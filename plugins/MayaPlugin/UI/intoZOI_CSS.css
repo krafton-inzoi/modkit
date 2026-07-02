@@ -46,7 +46,7 @@ QLabel#inZOILogo {
 
 /* DCCToolLogo QLabel 배경 및 투명도 */
 QLabel#DCCToolLogo {
-    image: url('UI/Source/Blender_Icon.svg');
+    image: url('UI/Source/May_Icon.svg');
     padding: 15px 0px 15px 0px;
     background: transparent;
 }
