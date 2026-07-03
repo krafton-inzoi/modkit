@@ -18,9 +18,10 @@ Supports inZOI character customization workflows in Blender and Autodesk Maya.
 
 ### Blender Plugin
 
-| Version | Date | File | SHA-256 |
-|---------|------|------|---------|
-| v1.0.0 | 2026-04-28 | `BlenderPlugin.zip` | `d1171747ee46c3e30ca2f6c1d6ced626922aafebc4cddfa9824f8ce07ce2df82` |
+| Version | Date | File | SHA-256 | Notes |
+|---------|------|------|---------|-------|
+| 202606 | 2026-07-02 | `BlenderPlugin.zip` | `d1171747ee46c3e30ca2f6c1d6ced626922aafebc4cddfa9824f8ce07ce2df82` | Added **Face** tab (MetaHuman eyebrow/beard modding support):<br>• **Face Import** — import MetaHuman face FBX<br>• **Attach to Face** — auto-rig facial parts such as eyebrows and beard<br>• **Material Cleanup** — auto-clean face, eyebrow, and beard materials<br>• **Apply NeckLine Skin Weights** — auto-apply neck seam skin weights (face modding only)<br>• **Open ModKit Assets** — quick shortcut to the ModKit sample asset folder |
+| 202603 | 2026-04-28 | `BlenderPlugin.zip` | `d1171747ee46c3e30ca2f6c1d6ced626922aafebc4cddfa9824f8ce07ce2df82` | Initial release |
 
 > The SHA-256 above is updated automatically at publish time. The same checksum is also written to `plugins/SHA256SUMS.txt`.
 
@@ -28,7 +29,8 @@ Supports inZOI character customization workflows in Blender and Autodesk Maya.
 
 | Version | Date | Notes |
 |---------|------|-------|
-| v1.0.0 | 2026-04-28 | Initial release |
+| 202606 | 2026-07-02 | Added **Face** tab (MetaHuman eyebrow/beard modding support):<br>• **Face Import** — import MetaHuman face FBX<br>• **Attach to Face** — auto-rig facial parts such as eyebrows and beard<br>• **Material Cleanup** — auto-clean face, eyebrow, and beard materials<br>• **Apply NeckLine Skin Weights** — auto-apply neck seam skin weights (face modding only)<br>• **Open ModKit Assets** — quick shortcut to the ModKit sample asset folder |
+| 202603 | 2026-04-28 | Initial release |
 
 ---
 

@@ -104,9 +104,6 @@
         <property name="text">
          <string/>
         </property>
-        <property name="pixmap">
-         <pixmap>../../Maya/proto_image/제목 없음-2.png</pixmap>
-        </property>
         <property name="alignment">
          <set>Qt::AlignCenter</set>
         </property>
