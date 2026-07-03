@@ -46,7 +46,7 @@ QLabel#inZOILogo {
 
 /* DCCToolLogo QLabel 배경 및 투명도 */
 QLabel#DCCToolLogo {
-    image: url('UI/Source/Blender_Icon.svg');
+    image: url('UI/Source/Maya_Icon.svg');
     padding: 15px 0px 15px 0px;
     background: transparent;
 }
@@ -230,52 +230,6 @@ QPushButton#HairBtn:checked {
 
 QPushButton#HairBtn:disabled {
     background-image: url('UI/Source/Hair_Disabled_Icon.png');
-}
-
-/* MotionBtn 스타일 */
-QPushButton#MotionBtn {
-    background-image: url('UI/Source/Motion_Default_Icon.png');
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
-QPushButton#MotionBtn:hover {
-    background-image: url('UI/Source/Motion_Hover_Icon.png');
-}
-
-QPushButton#MotionBtn:pressed {
-    background-image: url('UI/Source/Motion_Pressed_Icon.png');
-}
-
-QPushButton#MotionBtn:checked {
-    background-image: url('UI/Source/Motion_Pressed_Icon.png');
-}
-
-QPushButton#MotionBtn:disabled {
-    background-image: url('UI/Source/Motion_Disabled_Icon.png');
-}
-
-/* FurnitureBtn 스타일 */
-QPushButton#FurnitureBtn {
-    background-image: url('UI/Source/Furniture_Default_Icon.png');
-    background-repeat: no-repeat;
-    background-position: center;
-}
-
-QPushButton#FurnitureBtn:hover {
-    background-image: url('UI/Source/Furniture_Hover_Icon.png');
-}
-
-QPushButton#FurnitureBtn:pressed {
-    background-image: url('UI/Source/Furniture_Pressed_Icon.png');
-}
-
-QPushButton#FurnitureBtn:checked {
-    background-image: url('UI/Source/Furniture_Pressed_Icon.png');
-}
-
-QPushButton#FurnitureBtn:disabled {
-    background-image: url('UI/Source/Furniture_Disabled_Icon.png');
 }
 
 QPushButton#MaleBtn,
@@ -504,98 +458,6 @@ QGroupBox#ViewModeGrp {
     font-weight: bold;
     font-size: 20px;
     color: #3D3E5B;
-}
-
-/* ================================================================================================
-   QPushButton 스타일링 for SetsBtn, OutwearBtn, TopsBtn, BottomsBtn, ShoesBtn
-   ================================================================================================ */
-
-QPushButton#SetsBtn,
-QPushButton#OutwearBtn,
-QPushButton#TopsBtn,
-QPushButton#BottomsBtn,
-QPushButton#ShoesBtn {
-    /* 폰트 설정 */
-    font-family: 'Pretendard', sans-serif;
-    font-weight: 600; /* SemiBold */
-    font-size: 18px;
-    line-height: 36px;
-
-    /* 텍스트 정렬 및 색상 */
-    text-align: left;
-    color: rgba(132, 134, 148, 1);
-
-    /* 배경 및 테두리 설정 */
-    background-color: transparent;
-    border: none;
-    border-bottom: 3px solid transparent;
-
-    /* 패딩 설정 */
-    padding: 5px 10px;
-}
-
-/* Hover 상태 */
-QPushButton#SetsBtn:hover,
-QPushButton#OutwearBtn:hover,
-QPushButton#TopsBtn:hover,
-QPushButton#BottomsBtn:hover,
-QPushButton#ShoesBtn:hover {
-    color: #62ADF7;
-}
-
-/* Pressed 상태 */
-QPushButton#SetsBtn:pressed,
-QPushButton#OutwearBtn:pressed,
-QPushButton#TopsBtn:pressed,
-QPushButton#BottomsBtn:pressed,
-QPushButton#ShoesBtn:pressed {
-    color: #1B7FF5;
-    border-bottom-color: #1B7FF5;
-    border-radius: 0; /* 눌렀을 때도 둥근 모서리 없음 */
-}
-
-/* Checked 상태 */
-QPushButton#SetsBtn:checked,
-QPushButton#OutwearBtn:checked,
-QPushButton#TopsBtn:checked,
-QPushButton#BottomsBtn:checked,
-QPushButton#ShoesBtn:checked {
-    color: #1B7FF5;
-    border-bottom-color: #1B7FF5;
-    border-radius: 0; /* 눌렀을 때도 둥근 모서리 없음 */
-}
-
-/* Disabled 상태 */
-QPushButton#SetsBtn:disabled,
-QPushButton#OutwearBtn:disabled,
-QPushButton#TopsBtn:disabled,
-QPushButton#BottomsBtn:disabled,
-QPushButton#ShoesBtn:disabled {
-    color: rgba(132, 134, 148, 0.3);
-}
-
-QPushButton#SBSBtn {
-    background-color: #ccc; /* 비활성(OFF) 상태 배경색 */
-    border: none;
-    border-radius: 10px;
-    min-width: 120px;
-    min-height: 30px;
-    color: #ffffff;
-    font-family: 'Pretendard', sans-serif;
-    font-size: 16px;
-    font-weight: 500; /* Medium */
-    padding: 0;
-    text-align: center;
-}
-
-QPushButton#SBSBtn:checked {
-    /* 활성(ON) 상태 시 배경색 변경 */
-    background-color: #A1D4FD;
-}
-
-QPushButton#SBSBtn:hover {
-    /* 활성(ON) 상태 시 배경색 변경 */
-    background-color: #1B7FF5;
 }
 
 QRadioButton {
